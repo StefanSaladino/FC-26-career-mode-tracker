@@ -1,13 +1,57 @@
 {
-  "revision": "2cb0e33c2c17",
-  "articles": 907,
-  "results": 205,
+  "revision": "d399b9072abc",
+  "articles": 914,
+  "results": 208,
   "seasons": 5,
   "statsAudit": {
     "seasonPio": [
-      26,
+      30,
       3
     ],
+    "parmaScore": "Parma 1–3 Napoli",
+    "udineseCupScore": "Napoli 2–0 Udinese",
+    "juventusScore": "Napoli 3–1 Juventus",
+    "udineseSubs": {
+      "minute": "66",
+      "score": "0–0",
+      "playersOn": [
+        "Pio Esposito",
+        "Maximilian Beier",
+        "Warren Zaïre-Emery"
+      ],
+      "playersOff": [],
+      "replacedPlayersUnconfirmed": true
+    },
+    "juventusMilestones": {
+      "pioClubSeasonGoals": 30,
+      "pioCareerGoals": 174,
+      "pioCareerAssists": 77,
+      "pioCareerContributions": 251,
+      "beierCareerGoals": 139,
+      "beierCareerAssists": 100,
+      "beierSeasonAssists": 10,
+      "minute": "23"
+    },
+    "juventusReboundAssist": null,
+    "leaguePointsAfterParma": 40,
+    "leaguePointsAfterJuventus": 43,
+    "decemberFormThroughJuventus": {
+      "asOf": "2031-12-21",
+      "played": 5,
+      "wins": 5,
+      "goalsFor": 13,
+      "goalsAgainst": 2,
+      "cleanSheets": 3,
+      "pioGoals": 6,
+      "beierAssists": 5,
+      "results": [
+        "Napoli 3–0 Como",
+        "Liverpool 0–2 Napoli",
+        "Parma 1–3 Napoli",
+        "Napoli 2–0 Udinese",
+        "Napoli 3–1 Juventus"
+      ]
+    },
     "comoScore": "Napoli 3–0 Como",
     "comoHTXG": {
       "Napoli": 2.8,
@@ -165,27 +209,176 @@
       },
       {
         "date": "2031-12-13",
+        "season": "2031–32",
         "team": "Napoli",
         "opponent": "Parma",
         "venue": "Away",
         "competition": "Serie A",
-        "status": "scheduled"
+        "status": "completed",
+        "score": "3–1",
+        "resultText": "Parma 1–3 Napoli",
+        "goalsFor": 3,
+        "goalsAgainst": 1,
+        "halftime": "Parma 0–2 Napoli",
+        "events": [
+          {
+            "minute": "24",
+            "team": "Napoli",
+            "scorer": "João Neves",
+            "assist": "Riccardo Calafiori",
+            "officialAssist": true
+          },
+          {
+            "minute": "30",
+            "team": "Napoli",
+            "scorer": "Scott McTominay",
+            "assist": "Edoardo Rossetti",
+            "officialAssist": true
+          },
+          {
+            "minute": "60",
+            "team": "Parma",
+            "scorer": "Sørensen",
+            "assist": null,
+            "officialAssist": null
+          },
+          {
+            "minute": "90",
+            "team": "Napoli",
+            "scorer": "Pio Esposito",
+            "assist": "Warren Zaïre-Emery",
+            "officialAssist": true
+          }
+        ],
+        "cleanSheet": false,
+        "tacticalObservation": "Parma sat deep; space available to work possession back to Neves and McTominay. Napoli exploited it.",
+        "notes": "No final xG, shots, ratings, award, full XI or exact substitution chronology confirmed."
       },
       {
         "date": "2031-12-17",
+        "season": "2031–32",
         "team": "Napoli",
         "opponent": "Udinese",
         "venue": "Home",
         "competition": "Coppa Italia",
-        "status": "scheduled"
+        "status": "completed",
+        "score": "2–0",
+        "resultText": "Napoli 2–0 Udinese",
+        "goalsFor": 2,
+        "goalsAgainst": 0,
+        "halftime": "Napoli 0–0 Udinese",
+        "events": [
+          {
+            "minute": "72",
+            "team": "Napoli",
+            "scorer": "Pio Esposito",
+            "assist": "Maximilian Beier",
+            "officialAssist": true
+          },
+          {
+            "minute": "90",
+            "team": "Napoli",
+            "scorer": "Pio Esposito",
+            "assist": "Maximilian Beier",
+            "officialAssist": true
+          }
+        ],
+        "cleanSheet": true,
+        "substitutions": {
+          "minute": "66",
+          "score": "0–0",
+          "playersOn": [
+            "Pio Esposito",
+            "Maximilian Beier",
+            "Warren Zaïre-Emery"
+          ],
+          "playersOff": [],
+          "replacedPlayersUnconfirmed": true
+        },
+        "progressed": true,
+        "stage": null,
+        "nextOpponent": null,
+        "extraTime": false,
+        "pioMatch": {
+          "goals": 2,
+          "careerGoalsAfter": 173,
+          "careerAssistsAfter": 77,
+          "careerContributionsAfter": 250,
+          "seasonGoalsAfter": 29
+        },
+        "beierMatch": {
+          "assists": 2,
+          "careerAssistsAfter": 99,
+          "seasonAssistsAfter": 9
+        },
+        "notes": "No confirmed cup round, next opponent, final xG, shots, ratings, award or full XI."
       },
       {
         "date": "2031-12-21",
+        "season": "2031–32",
         "team": "Napoli",
         "opponent": "Juventus",
         "venue": "Home",
         "competition": "Serie A",
-        "status": "scheduled"
+        "status": "completed",
+        "score": "3–1",
+        "resultText": "Napoli 3–1 Juventus",
+        "goalsFor": 3,
+        "goalsAgainst": 1,
+        "halftime": "Napoli 1–1 Juventus",
+        "events": [
+          {
+            "minute": "23",
+            "team": "Napoli",
+            "scorer": "Pio Esposito",
+            "assist": "Maximilian Beier",
+            "officialAssist": true
+          },
+          {
+            "minute": "32",
+            "team": "Juventus",
+            "scorer": "Bernardo Lima",
+            "assist": null,
+            "officialAssist": null,
+            "notes": "Spectacular strike from outside the penalty area"
+          },
+          {
+            "minute": "53",
+            "team": "Napoli",
+            "scorer": "Estêvão",
+            "assist": null,
+            "officialAssist": false,
+            "notes": "Rebound from Pio's shot off the post; explicitly no assist"
+          },
+          {
+            "minute": "81",
+            "team": "Napoli",
+            "scorer": "Sebastiano Esposito",
+            "assist": "Scott McTominay",
+            "officialAssist": true
+          }
+        ],
+        "cleanSheet": false,
+        "woodwork": [
+          {
+            "minute": "53",
+            "player": "Pio Esposito",
+            "outcome": "Post, rebound scored by Estêvão",
+            "officialAssist": false
+          }
+        ],
+        "milestones": {
+          "pioClubSeasonGoals": 30,
+          "pioCareerGoals": 174,
+          "pioCareerAssists": 77,
+          "pioCareerContributions": 251,
+          "beierCareerGoals": 139,
+          "beierCareerAssists": 100,
+          "beierSeasonAssists": 10,
+          "minute": "23"
+        },
+        "brothersBothScored": true,
+        "notes": "Pio/Beier confirmed by manager's elliptical reference to preceding milestone discussion; no final xG, ratings, XI, substitutions or official award confirmed."
       },
       {
         "date": "2031-12-27",
@@ -231,7 +424,7 @@
     "keanPortugalAssists": 2,
     "italyFourFriendlyGoals": 12,
     "careerPio": [
-      170,
+      174,
       77
     ],
     "historicalPio": [
@@ -251,9 +444,9 @@
       "goalDifference": 10,
       "points": 20
     },
-    "nextClub": "Parma",
+    "nextClub": "Bologna",
     "latestEurope": "Liverpool 0–2 Napoli",
-    "latestSerieA": "Napoli 3–0 Como",
+    "latestSerieA": "Napoli 3–1 Juventus",
     "latestInternational": "Italy 2–1 Portugal",
     "italyPioHatTrick": 10,
     "indonesiaHalfTimeXG": {
@@ -323,7 +516,7 @@
     "calafioriSeasonAssist": 1
   },
   "publicationVoice": {
-    "articleCount": 907
+    "articleCount": 914
   },
   "legacyErrors": []
 }
