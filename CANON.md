@@ -1,3 +1,17 @@
+## 21 DECEMBER 2031 — NAPOLI 3–1 JUVENTUS; BOTH ESPOSITOS SCORE, TWO MILESTONES
+
+FT 3–1, HT 1–1. 23′ Pio (Beier; manager's elliptical confirmation in milestone context), 32′ Bernardo Lima (screamer outside area; assist unknown), 53′ Pio hits post and Estêvão buries rebound **no official assist**, 81′ Sebastiano (McTominay). Pio 30G3A competitive club this season, career 174G77A (251 contributions). Beier 6G10A season, 139G100A career. Serie A P16 W14 D1 L1 GF44 GA12 GD+32 43pts, rank unknown. UCL unchanged P6 W5 D0 L1 GF14 GA3 GD+11 15pts. December five wins GF13 GA2, three clean sheets, Pio six goals, Beier five assists. Next Bologna away 27 Dec; no later fixture confirmed. Manager authorizes missing stories after FT. Seven articles incl. reports, midfield analysis, milestone feature, brothers feature, Bellandi balanced opinion; no invented manager quotes or private discussion. Previous edition compiled b74cc6bfba6f5467c398d088d8a6679b804c4656, 907 articles, 205 results, legacyErrors empty. No current publication claim until build verification.
+
+## 17 DECEMBER 2031 — NAPOLI 2–0 UDINESE, COPPA ITALIA
+
+0–0 through 66′; Pio, Beier, Warren introduced together (departing players not confirmed). Pio 72′ and 90′ both Beier assists. FT 2–0, clean sheet, advance without extra time; round and next opponent unknown. Pio 29G season, career 173G77A (250 contributions); Beier 99 career assists, nine this season. No confirmed full XI, xG, shots, official MOTM or ratings.
+
+## 13 DECEMBER 2031 — PARMA 1–3 NAPOLI
+
+24′ Neves (Calafiori), 30′ McTominay (Rossetti), 60′ Sørensen (assist unknown), 90′ Pio (Warren). HT 2–0, FT 3–1. Parma sat deep; Napoli exploited room to recycle to Neves and McTominay. No invented finishing techniques, xG, ratings, XI or substitutions. Serie A P15 W13 D1 L1 GF41 GA11 GD+30 40pts. Pio 27G3A season 171G77A career; other credits updated strictly club-only.
+
+---
+
 ## 9 DECEMBER 2031 — LIVERPOOL 0–2 NAPOLI; PIO BRACE AT ANFIELD, FIVE STRAIGHT EUROPEAN WINS
 
 Manager-confirmed UCL away FT Liverpool 0–2 Napoli; HT 0–1 inferred from goals. 34′ Pio (Beier), 56′ Pio (Estêvão). Clean sheet. No final xG, shots, ratings, award, lineup or substitutions supplied. UCL P6 W5 D0 L1 GF14 GA3 GD+11 15pts, rank unknown; five consecutive wins after Arsenal, GF14 GA2 in that run. Four clean sheets in six matches; two consecutive European away 2–0 wins. Archived 17 Sep 2030 Napoli 3–0 Liverpool: Pio 11′ (Neves), 33′ (Beier), Beier 43′ (Pio). Pio 4G1A in two documented meetings, involved in all five goals. Club season 26G3A, career 170G77A; Beier 6G7A career 139G97A, Estêvão 3G7A career 6G14A. Response after Bergamo 2W GF5 GA0. Next Parma away 13 Dec, Udinese cup 17 Dec, Juventus home 21 Dec, Bologna away 27 Dec; no later European fixture confirmed. Manager authorized six missing stories, including Bellandi's fair response, two match reports, Pio, Epolo and Sebastiano features. No private discussion or invented manager quotes in public coverage. November edition compiled 9b1806f0e3de7ddc1daedbd7e649b7db5c133904: 901 articles, 203 results, no legacy errors. New build verification separate.
