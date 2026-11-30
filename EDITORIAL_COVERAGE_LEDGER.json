@@ -209,72 +209,90 @@
     }
   ],
   "latest_confirmed_match": {
-    "date": "2031-12-21",
+    "date": "2032-01-02",
     "season": "2031–32",
     "team": "Napoli",
-    "opponent": "Juventus",
+    "opponent": "Roma",
     "venue": "Home",
-    "competition": "Serie A",
+    "venueNote": "Calendar designation only; actual stadium not established",
+    "competition": "Supercoppa Italiana",
+    "stage": "Semifinal",
+    "round": "Semifinal",
     "status": "completed",
-    "score": "3–1",
-    "resultText": "Napoli 3–1 Juventus",
-    "goalsFor": 3,
-    "goalsAgainst": 1,
-    "halftime": "Napoli 1–1 Juventus",
+    "score": "5–2",
+    "resultText": "Napoli 5–2 Roma",
+    "goalsFor": 5,
+    "goalsAgainst": 2,
+    "halftime": "Napoli 2–2 Roma",
     "events": [
       {
-        "minute": "23",
+        "minute": "6",
+        "team": "Roma",
+        "scorer": "Matías Soulé",
+        "assist": null,
+        "officialAssist": null
+      },
+      {
+        "minute": "15",
+        "team": "Roma",
+        "scorer": "Bayliss",
+        "assist": null,
+        "officialAssist": null
+      },
+      {
+        "minute": "19",
         "team": "Napoli",
         "scorer": "Pio Esposito",
-        "assist": "Maximilian Beier",
+        "assist": "Estêvão",
         "officialAssist": true
       },
       {
-        "minute": "32",
-        "team": "Juventus",
-        "scorer": "Bernardo Lima",
-        "assist": null,
-        "officialAssist": null,
-        "notes": "Spectacular strike from outside the penalty area"
+        "minute": "42",
+        "team": "Napoli",
+        "scorer": "Pio Esposito",
+        "assist": "Estêvão",
+        "officialAssist": true
       },
       {
-        "minute": "53",
+        "minute": "60",
         "team": "Napoli",
-        "scorer": "Estêvão",
-        "assist": null,
-        "officialAssist": false,
-        "notes": "Rebound from Pio's shot off the post; explicitly no assist"
+        "scorer": "Pio Esposito",
+        "assist": "João Neves",
+        "officialAssist": true
       },
       {
-        "minute": "81",
+        "minute": "71",
         "team": "Napoli",
-        "scorer": "Sebastiano Esposito",
-        "assist": "Scott McTominay",
+        "scorer": "Maximilian Beier",
+        "assist": "Pio Esposito",
+        "officialAssist": true
+      },
+      {
+        "minute": "90+3",
+        "team": "Napoli",
+        "scorer": "Maximilian Beier",
+        "assist": "Pio Esposito",
         "officialAssist": true
       }
     ],
+    "progressed": true,
+    "trophyWon": false,
+    "extraTime": false,
     "cleanSheet": false,
-    "woodwork": [
-      {
-        "minute": "53",
-        "player": "Pio Esposito",
-        "outcome": "Post, rebound scored by Estêvão",
-        "officialAssist": false
-      }
-    ],
-    "milestones": {
-      "pioClubSeasonGoals": 30,
-      "pioCareerGoals": 174,
-      "pioCareerAssists": 77,
-      "pioCareerContributions": 251,
-      "beierCareerGoals": 139,
-      "beierCareerAssists": 100,
-      "beierSeasonAssists": 10,
-      "minute": "23"
+    "finalOpponent": null,
+    "finalDate": null,
+    "pioMatch": {
+      "goals": 3,
+      "assists": 2,
+      "goalInvolvements": 5,
+      "teamGoals": 5,
+      "seasonGoalsAfter": 34,
+      "seasonAssistsAfter": 5,
+      "careerGoalsAfter": 178,
+      "careerAssistsAfter": 79
     },
-    "brothersBothScored": true,
-    "notes": "Pio/Beier confirmed by manager's elliptical reference to preceding milestone discussion; no final xG, ratings, XI, substitutions or official award confirmed.",
-    "result": "Napoli 3–1 Juventus"
+    "notes": "Manager explicitly confirmed semifinal, final still to play, full time 5–2. No ratings, shots, xG, lineup, substitutions, official MOTM, final venue or opponent established.",
+    "result": "Napoli 5–2 Roma"
   },
   "manager_press": {
     "status": "optional",
@@ -290,8 +308,33 @@
     "may_end": true
   },
   "latest_newsroom_package": {
-    "phase": "13–21 December 2031 · Parma, Udinese, Juventus",
+    "phase": "27 December 2031–2 January 2032 · Bologna, month review, January and Roma semifinal",
     "status": "Authorised source package; build/deployment separate",
+    "stories": [
+      "napoli-roma-five-two-supercoppa-semifinal-jan2-2032",
+      "pio-three-goals-two-assists-roma-jan2-2032",
+      "bellandi-bologna-roma-two-defensive-lessons-jan2-2032",
+      "bologna-napoli-openda-stoppage-time-dec27-2031",
+      "napoli-december-review-2031",
+      "napoli-january-2032-fixture-preview"
+    ],
+    "sources": [
+      "stories-bologna-roma-january2032.js",
+      "site-visible-bologna-roma-january2032.js"
+    ],
+    "counts": {
+      "articles": 6,
+      "paragraphs": 53,
+      "topLevel": 57,
+      "threadedReplies": 7,
+      "totalComments": 64
+    },
+    "standards": "Semifinal qualification only; final TBD; verified top six; two crest identifications provisional/unknown; no private goals or invented quotes",
+    "imagery": "Previously approved archival illustrations"
+  },
+  "previous_newsroom_package": {
+    "phase": "13–21 December 2031 · Parma, Udinese, Juventus",
+    "status": "Compiled snapshot verified",
     "stories": [
       "napoli-juventus-three-one-esposito-brothers-dec21-2031",
       "pio-thirty-beier-hundred-assists-juventus-dec21-2031",
@@ -313,33 +356,8 @@
       "totalComments": 76
     },
     "standards": "Confirmed goal/assist chronology, cup subs, no rebound assist, no invented stats or quotes; private staff discussion excluded",
-    "imagery": "Previously approved archival illustrations"
-  },
-  "previous_newsroom_package": {
-    "phase": "6–9 December 2031 · Como and Liverpool wins",
-    "status": "Compiled snapshot verified",
-    "stories": [
-      "liverpool-napoli-two-nil-pio-brace-dec9-2031",
-      "pio-liverpool-four-goals-one-assist-dec9-2031",
-      "bellandi-napoli-response-como-liverpool-dec9-2031",
-      "napoli-como-three-nil-seba-moore-mctominay-dec6-2031",
-      "epolo-double-save-moore-counter-como-dec6-2031",
-      "sebastiano-esposito-como-opportunity-dec6-2031"
-    ],
-    "sources": [
-      "stories-como-liverpool-dec2031.js",
-      "site-visible-como-liverpool-dec2031.js"
-    ],
-    "counts": {
-      "articles": 6,
-      "paragraphs": 52,
-      "topLevel": 59,
-      "threadedReplies": 11,
-      "totalComments": 70
-    },
-    "standards": "HT xG only; Epolo two saves, no full total or official MOTM; no invented quotes; Liverpool record verified",
     "imagery": "Previously approved archival illustrations",
-    "compiledCommit": "b74cc6bfba6f5467c398d088d8a6679b804c4656"
+    "compiledCommit": "aa9d9ee65e9c71673aeff5b19b921b729dc54de9"
   },
   "release_history": [
     {
@@ -681,294 +699,180 @@
     "success": true
   },
   "latest_calendar_update": {
-    "period": "December 2031",
+    "period": "January 2032",
     "confirmed": [
       {
-        "date": "2031-12-06",
+        "date": "2032-01-02",
         "season": "2031–32",
         "team": "Napoli",
-        "opponent": "Como",
+        "opponent": "Roma",
         "venue": "Home",
-        "competition": "Serie A",
+        "venueNote": "Calendar designation only; actual stadium not established",
+        "competition": "Supercoppa Italiana",
+        "stage": "Semifinal",
+        "round": "Semifinal",
         "status": "completed",
-        "score": "3–0",
-        "resultText": "Napoli 3–0 Como",
-        "goalsFor": 3,
-        "goalsAgainst": 0,
-        "halftime": "Napoli 2–0 Como",
+        "score": "5–2",
+        "resultText": "Napoli 5–2 Roma",
+        "goalsFor": 5,
+        "goalsAgainst": 2,
+        "halftime": "Napoli 2–2 Roma",
         "events": [
           {
-            "minute": "14",
-            "team": "Napoli",
-            "scorer": "Sebastiano Esposito",
-            "assist": "Maximilian Beier",
-            "officialAssist": true
-          },
-          {
-            "minute": "28",
-            "team": "Napoli",
-            "scorer": "Mikey Moore",
-            "assist": "Estêvão",
-            "officialAssist": true,
-            "notes": "Counterattack after Epolo double save; Estêvão cross, Moore header"
-          },
-          {
-            "minute": "86",
-            "team": "Napoli",
-            "scorer": "Scott McTominay",
-            "assist": "Nico Paz",
-            "officialAssist": true,
-            "notes": "Strike from outside box"
-          }
-        ],
-        "xGAtHalfTime": {
-          "Napoli": 2.8,
-          "Como": null
-        },
-        "xGFullTime": null,
-        "epoloDoubleSave": {
-          "minute": null,
-          "beforeGoalMinute": "28",
-          "initialChance": "De Coster alone",
-          "saves": 2,
-          "secondSave": "Rebound",
-          "followedBy": "Napoli counterattack, Estêvão cross, Moore header",
-          "officialAssist": null,
-          "totalMatchSaves": null
-        },
-        "cleanSheet": true,
-        "staffSelection": {
-          "player": "Matthieu Epolo",
-          "type": "Sandro's personal selection, not official MOTM"
-        },
-        "notes": "No final xG, shots, ratings, official award, substitutions or XI confirmed."
-      },
-      {
-        "date": "2031-12-09",
-        "season": "2031–32",
-        "team": "Napoli",
-        "opponent": "Liverpool",
-        "venue": "Away",
-        "competition": "Champions League",
-        "stage": "League phase",
-        "status": "completed",
-        "score": "2–0",
-        "resultText": "Liverpool 0–2 Napoli",
-        "goalsFor": 2,
-        "goalsAgainst": 0,
-        "halftime": "Liverpool 0–1 Napoli",
-        "events": [
-          {
-            "minute": "34",
-            "team": "Napoli",
-            "scorer": "Pio Esposito",
-            "assist": "Maximilian Beier",
-            "officialAssist": true
-          },
-          {
-            "minute": "56",
-            "team": "Napoli",
-            "scorer": "Pio Esposito",
-            "assist": "Estêvão",
-            "officialAssist": true
-          }
-        ],
-        "pioMatch": {
-          "goals": 2,
-          "assists": 0,
-          "clubSeasonGoalsAfter": 26,
-          "careerGoalsAfter": 170
-        },
-        "cleanSheet": true,
-        "notes": "FT confirmed, HT inferred from goal chronology; no shots/xG, ratings, award, XI or substitutions supplied."
-      },
-      {
-        "date": "2031-12-13",
-        "season": "2031–32",
-        "team": "Napoli",
-        "opponent": "Parma",
-        "venue": "Away",
-        "competition": "Serie A",
-        "status": "completed",
-        "score": "3–1",
-        "resultText": "Parma 1–3 Napoli",
-        "goalsFor": 3,
-        "goalsAgainst": 1,
-        "halftime": "Parma 0–2 Napoli",
-        "events": [
-          {
-            "minute": "24",
-            "team": "Napoli",
-            "scorer": "João Neves",
-            "assist": "Riccardo Calafiori",
-            "officialAssist": true
-          },
-          {
-            "minute": "30",
-            "team": "Napoli",
-            "scorer": "Scott McTominay",
-            "assist": "Edoardo Rossetti",
-            "officialAssist": true
-          },
-          {
-            "minute": "60",
-            "team": "Parma",
-            "scorer": "Sørensen",
+            "minute": "6",
+            "team": "Roma",
+            "scorer": "Matías Soulé",
             "assist": null,
             "officialAssist": null
           },
           {
-            "minute": "90",
-            "team": "Napoli",
-            "scorer": "Pio Esposito",
-            "assist": "Warren Zaïre-Emery",
-            "officialAssist": true
-          }
-        ],
-        "cleanSheet": false,
-        "tacticalObservation": "Parma sat deep; space available to work possession back to Neves and McTominay. Napoli exploited it.",
-        "notes": "No final xG, shots, ratings, award, full XI or exact substitution chronology confirmed."
-      },
-      {
-        "date": "2031-12-17",
-        "season": "2031–32",
-        "team": "Napoli",
-        "opponent": "Udinese",
-        "venue": "Home",
-        "competition": "Coppa Italia",
-        "status": "completed",
-        "score": "2–0",
-        "resultText": "Napoli 2–0 Udinese",
-        "goalsFor": 2,
-        "goalsAgainst": 0,
-        "halftime": "Napoli 0–0 Udinese",
-        "events": [
+            "minute": "15",
+            "team": "Roma",
+            "scorer": "Bayliss",
+            "assist": null,
+            "officialAssist": null
+          },
           {
-            "minute": "72",
+            "minute": "19",
             "team": "Napoli",
             "scorer": "Pio Esposito",
-            "assist": "Maximilian Beier",
+            "assist": "Estêvão",
             "officialAssist": true
           },
           {
-            "minute": "90",
+            "minute": "42",
             "team": "Napoli",
             "scorer": "Pio Esposito",
-            "assist": "Maximilian Beier",
+            "assist": "Estêvão",
+            "officialAssist": true
+          },
+          {
+            "minute": "60",
+            "team": "Napoli",
+            "scorer": "Pio Esposito",
+            "assist": "João Neves",
+            "officialAssist": true
+          },
+          {
+            "minute": "71",
+            "team": "Napoli",
+            "scorer": "Maximilian Beier",
+            "assist": "Pio Esposito",
+            "officialAssist": true
+          },
+          {
+            "minute": "90+3",
+            "team": "Napoli",
+            "scorer": "Maximilian Beier",
+            "assist": "Pio Esposito",
             "officialAssist": true
           }
         ],
-        "cleanSheet": true,
-        "substitutions": {
-          "minute": "66",
-          "score": "0–0",
-          "playersOn": [
-            "Pio Esposito",
-            "Maximilian Beier",
-            "Warren Zaïre-Emery"
-          ],
-          "playersOff": [],
-          "replacedPlayersUnconfirmed": true
-        },
         "progressed": true,
-        "stage": null,
-        "nextOpponent": null,
+        "trophyWon": false,
         "extraTime": false,
+        "cleanSheet": false,
+        "finalOpponent": null,
+        "finalDate": null,
         "pioMatch": {
-          "goals": 2,
-          "careerGoalsAfter": 173,
-          "careerAssistsAfter": 77,
-          "careerContributionsAfter": 250,
-          "seasonGoalsAfter": 29
-        },
-        "beierMatch": {
+          "goals": 3,
           "assists": 2,
-          "careerAssistsAfter": 99,
-          "seasonAssistsAfter": 9
+          "goalInvolvements": 5,
+          "teamGoals": 5,
+          "seasonGoalsAfter": 34,
+          "seasonAssistsAfter": 5,
+          "careerGoalsAfter": 178,
+          "careerAssistsAfter": 79
         },
-        "notes": "No confirmed cup round, next opponent, final xG, shots, ratings, award or full XI."
+        "notes": "Manager explicitly confirmed semifinal, final still to play, full time 5–2. No ratings, shots, xG, lineup, substitutions, official MOTM, final venue or opponent established."
       },
       {
-        "date": "2031-12-21",
-        "season": "2031–32",
+        "date": "2032-01-07",
         "team": "Napoli",
-        "opponent": "Juventus",
+        "opponent": "Genoa",
         "venue": "Home",
         "competition": "Serie A",
-        "status": "completed",
-        "score": "3–1",
-        "resultText": "Napoli 3–1 Juventus",
-        "goalsFor": 3,
-        "goalsAgainst": 1,
-        "halftime": "Napoli 1–1 Juventus",
-        "events": [
-          {
-            "minute": "23",
-            "team": "Napoli",
-            "scorer": "Pio Esposito",
-            "assist": "Maximilian Beier",
-            "officialAssist": true
-          },
-          {
-            "minute": "32",
-            "team": "Juventus",
-            "scorer": "Bernardo Lima",
-            "assist": null,
-            "officialAssist": null,
-            "notes": "Spectacular strike from outside the penalty area"
-          },
-          {
-            "minute": "53",
-            "team": "Napoli",
-            "scorer": "Estêvão",
-            "assist": null,
-            "officialAssist": false,
-            "notes": "Rebound from Pio's shot off the post; explicitly no assist"
-          },
-          {
-            "minute": "81",
-            "team": "Napoli",
-            "scorer": "Sebastiano Esposito",
-            "assist": "Scott McTominay",
-            "officialAssist": true
-          }
-        ],
-        "cleanSheet": false,
-        "woodwork": [
-          {
-            "minute": "53",
-            "player": "Pio Esposito",
-            "outcome": "Post, rebound scored by Estêvão",
-            "officialAssist": false
-          }
-        ],
-        "milestones": {
-          "pioClubSeasonGoals": 30,
-          "pioCareerGoals": 174,
-          "pioCareerAssists": 77,
-          "pioCareerContributions": 251,
-          "beierCareerGoals": 139,
-          "beierCareerAssists": 100,
-          "beierSeasonAssists": 10,
-          "minute": "23"
-        },
-        "brothersBothScored": true,
-        "notes": "Pio/Beier confirmed by manager's elliptical reference to preceding milestone discussion; no final xG, ratings, XI, substitutions or official award confirmed."
+        "status": "scheduled",
+        "opponentConfirmed": true
       },
       {
-        "date": "2031-12-27",
+        "date": "2032-01-11",
         "team": "Napoli",
-        "opponent": "Bologna",
+        "opponent": "Sampdoria",
         "venue": "Away",
         "competition": "Serie A",
-        "status": "scheduled"
+        "status": "scheduled",
+        "opponentConfirmed": true
+      },
+      {
+        "date": "2032-01-14",
+        "team": "Napoli",
+        "opponent": "Latium",
+        "venue": "Away",
+        "competition": "Serie A",
+        "status": "scheduled",
+        "opponentConfirmed": true
+      },
+      {
+        "date": "2032-01-17",
+        "team": "Napoli",
+        "opponent": "Palermo",
+        "venue": "Home",
+        "competition": "Serie A",
+        "status": "scheduled",
+        "opponentConfirmed": true
+      },
+      {
+        "date": "2032-01-20",
+        "team": "Napoli",
+        "opponent": "Borussia Dortmund",
+        "venue": "Home",
+        "competition": "Champions League",
+        "status": "scheduled",
+        "opponentConfirmed": true
+      },
+      {
+        "date": "2032-01-25",
+        "team": "Napoli",
+        "opponent": "Como (provisional)",
+        "venue": "Away",
+        "competition": "Serie A",
+        "status": "scheduled",
+        "opponentConfirmed": false
+      },
+      {
+        "date": "2032-01-28",
+        "team": "Napoli",
+        "opponent": "Opponent to be confirmed",
+        "venue": "Away",
+        "competition": "Champions League",
+        "status": "scheduled",
+        "opponentConfirmed": false
+      },
+      {
+        "date": "2032-01-31",
+        "team": "Napoli",
+        "opponent": "Bergamo",
+        "venue": "Home",
+        "competition": "Serie A",
+        "status": "scheduled",
+        "opponentConfirmed": true
       }
     ],
-    "status": "First five December matches completed",
-    "nextClub": "Bologna away 27 December",
-    "nextSerieA": "Bologna away 27 December",
-    "nextEurope": null,
-    "nextCup": null,
+    "pendingSupercoppaFinal": {
+      "date": null,
+      "team": "Napoli",
+      "opponent": "Final opponent TBD",
+      "venue": null,
+      "competition": "Supercoppa Italiana",
+      "stage": "Final",
+      "round": "Final",
+      "status": "pending",
+      "opponentConfirmed": false
+    },
+    "nextClub": "Supercoppa final, date and opponent TBD",
+    "nextSerieA": "Genoa home 7 January",
+    "nextEurope": "Dortmund home 20 January",
     "nextInternational": null
   },
   "latest_canon_only_checkpoint": {
@@ -2687,22 +2591,93 @@
   },
   "latest_league_2031_32": {
     "season": "2031–32",
-    "played": 16,
+    "played": 17,
     "won": 14,
     "drawn": 1,
-    "lost": 1,
-    "goalsFor": 44,
-    "goalsAgainst": 12,
-    "goalDifference": 32,
+    "lost": 2,
+    "goalsFor": 45,
+    "goalsAgainst": 14,
+    "goalDifference": 31,
     "points": 43,
-    "position": null,
-    "asOf": "2031-12-21",
-    "lastOpponent": "Juventus",
+    "position": 1,
+    "asOf": "2032-01-01",
+    "lastOpponent": "Bologna",
+    "runnerUp": "Fiorentina",
+    "runnerUpPoints": 37,
+    "leadPoints": 6,
     "competition": "Serie A",
-    "latestResult": "Napoli 3–1 Juventus",
-    "previousResult": "Parma 1–3 Napoli",
-    "nextOpponent": "Bologna",
-    "nextDate": "2031-12-27"
+    "latestResult": "Bologna 2–1 Napoli",
+    "previousResult": "Napoli 3–1 Juventus",
+    "nextOpponent": "Genoa",
+    "nextDate": "2032-01-07",
+    "verifiedTopSix": [
+      [
+        "SSC Napoli",
+        17,
+        14,
+        1,
+        2,
+        45,
+        14,
+        31,
+        43
+      ],
+      [
+        "Fiorentina",
+        17,
+        12,
+        1,
+        4,
+        33,
+        15,
+        18,
+        37
+      ],
+      [
+        "Torino",
+        17,
+        10,
+        4,
+        3,
+        30,
+        18,
+        12,
+        34
+      ],
+      [
+        "Milano FC",
+        17,
+        10,
+        4,
+        3,
+        28,
+        17,
+        11,
+        34
+      ],
+      [
+        "Juventus",
+        17,
+        10,
+        4,
+        3,
+        29,
+        19,
+        10,
+        34
+      ],
+      [
+        "Bergamo Calcio",
+        17,
+        9,
+        4,
+        4,
+        26,
+        20,
+        6,
+        31
+      ]
+    ]
   },
   "latest_calendar_aug_sep_2031": {
     "confirmedFrom": "Two manager-provided August and September 2031 calendar screenshots",
@@ -2841,16 +2816,16 @@
     "competition": "Champions League",
     "latestResult": "Liverpool 0–2 Napoli",
     "previousResult": "Sporting CP 0–2 Napoli",
-    "nextOpponent": null,
-    "nextDate": null
+    "nextOpponent": "Borussia Dortmund",
+    "nextDate": "2032-01-20"
   },
   "latest_club_contributions_2031_32": {
-    "asOf": "2031-12-21",
+    "asOf": "2032-01-02",
     "scope": "Competitive Napoli club only, no Italy or shootouts",
     "clubSeason": {
       "Pio Esposito": [
-        30,
-        3
+        34,
+        5
       ],
       "Sebastiano Esposito": [
         4,
@@ -2862,7 +2837,7 @@
       ],
       "Estêvão": [
         4,
-        7
+        9
       ],
       "Warren Zaïre-Emery": [
         2,
@@ -2870,15 +2845,15 @@
       ],
       "João Neves": [
         4,
-        4
+        5
       ],
       "Nico Paz": [
         2,
         5
       ],
       "Maximilian Beier": [
-        6,
-        10
+        8,
+        11
       ],
       "Anton Stach": [
         0,
@@ -2908,8 +2883,8 @@
     "totals": [
       [
         "Pio Esposito",
-        30,
-        3
+        34,
+        5
       ],
       [
         "Sebastiano Esposito",
@@ -2924,7 +2899,7 @@
       [
         "Estêvão",
         4,
-        7
+        9
       ],
       [
         "Warren Zaïre-Emery",
@@ -2934,7 +2909,7 @@
       [
         "João Neves",
         4,
-        4
+        5
       ],
       [
         "Nico Paz",
@@ -2943,8 +2918,8 @@
       ],
       [
         "Maximilian Beier",
-        6,
-        10
+        8,
+        11
       ],
       [
         "Anton Stach",
@@ -2979,12 +2954,12 @@
     ],
     "careerConfirmed": {
       "Pio Esposito": [
-        174,
-        77
+        178,
+        79
       ],
       "Maximilian Beier": [
-        139,
-        100
+        141,
+        101
       ],
       "Nico Paz": [
         22,
@@ -3020,7 +2995,7 @@
       ],
       "João Neves": [
         11,
-        13
+        14
       ],
       "Warren Zaïre-Emery": [
         8,
@@ -3036,7 +3011,7 @@
       ],
       "Estêvão": [
         7,
-        14
+        16
       ],
       "Lirim Hasa": [
         2,
@@ -3127,7 +3102,7 @@
         3
       ]
     },
-    "notes": "Parma, Udinese and Juventus goals and official assists only. Estêvão rebound unassisted."
+    "notes": "Bologna and Roma official goals/assists only."
   },
   "latest_academy_2031_32": {
     "snapshotPeriod": "September 2031 after Inter match, exact calendar day unknown",
@@ -3964,6 +3939,31 @@
         "totalComments": 76
       },
       "standards": "Confirmed goal/assist chronology, cup subs, no rebound assist, no invented stats or quotes; private staff discussion excluded",
+      "imagery": "Previously approved archival illustrations"
+    },
+    {
+      "phase": "27 December 2031–2 January 2032 · Bologna, month review, January and Roma semifinal",
+      "status": "Authorised source package; build/deployment separate",
+      "stories": [
+        "napoli-roma-five-two-supercoppa-semifinal-jan2-2032",
+        "pio-three-goals-two-assists-roma-jan2-2032",
+        "bellandi-bologna-roma-two-defensive-lessons-jan2-2032",
+        "bologna-napoli-openda-stoppage-time-dec27-2031",
+        "napoli-december-review-2031",
+        "napoli-january-2032-fixture-preview"
+      ],
+      "sources": [
+        "stories-bologna-roma-january2032.js",
+        "site-visible-bologna-roma-january2032.js"
+      ],
+      "counts": {
+        "articles": 6,
+        "paragraphs": 53,
+        "topLevel": 57,
+        "threadedReplies": 7,
+        "totalComments": 64
+      },
+      "standards": "Semifinal qualification only; final TBD; verified top six; two crest identifications provisional/unknown; no private goals or invented quotes",
       "imagery": "Previously approved archival illustrations"
     }
   ],
@@ -4884,5 +4884,156 @@
       "lastOpponent": "Juventus"
     },
     "managerAuthorized": true
+  },
+  "bologna_dec27_2031": {
+    "date": "2031-12-27",
+    "season": "2031–32",
+    "team": "Napoli",
+    "opponent": "Bologna",
+    "venue": "Away",
+    "competition": "Serie A",
+    "status": "completed",
+    "score": "1–2",
+    "resultText": "Bologna 2–1 Napoli",
+    "goalsFor": 1,
+    "goalsAgainst": 2,
+    "halftime": "Bologna 0–0 Napoli",
+    "events": [
+      {
+        "minute": "47",
+        "team": "Bologna",
+        "scorer": "Loïs Openda",
+        "assist": null,
+        "officialAssist": null
+      },
+      {
+        "minute": "87",
+        "team": "Napoli",
+        "scorer": "Pio Esposito",
+        "assist": "Maximilian Beier",
+        "officialAssist": true
+      },
+      {
+        "minute": "90+1",
+        "team": "Bologna",
+        "scorer": "Loïs Openda",
+        "assist": null,
+        "officialAssist": null
+      }
+    ],
+    "cleanSheet": false,
+    "notes": "Second league defeat; decisive goal in stoppage time. No exact defensive sequence, ratings, shots, xG, lineup or substitutions established.",
+    "leagueAfter": {
+      "season": "2031–32",
+      "played": 17,
+      "won": 14,
+      "drawn": 1,
+      "lost": 2,
+      "goalsFor": 45,
+      "goalsAgainst": 14,
+      "goalDifference": 31,
+      "points": 43,
+      "position": 1,
+      "asOf": "2032-01-01",
+      "lastOpponent": "Bologna",
+      "runnerUp": "Fiorentina",
+      "runnerUpPoints": 37,
+      "leadPoints": 6
+    },
+    "managerAuthorized": true
+  },
+  "roma_supercoppa_semifinal_jan2_2032": {
+    "date": "2032-01-02",
+    "season": "2031–32",
+    "team": "Napoli",
+    "opponent": "Roma",
+    "venue": "Home",
+    "venueNote": "Calendar designation only; actual stadium not established",
+    "competition": "Supercoppa Italiana",
+    "stage": "Semifinal",
+    "round": "Semifinal",
+    "status": "completed",
+    "score": "5–2",
+    "resultText": "Napoli 5–2 Roma",
+    "goalsFor": 5,
+    "goalsAgainst": 2,
+    "halftime": "Napoli 2–2 Roma",
+    "events": [
+      {
+        "minute": "6",
+        "team": "Roma",
+        "scorer": "Matías Soulé",
+        "assist": null,
+        "officialAssist": null
+      },
+      {
+        "minute": "15",
+        "team": "Roma",
+        "scorer": "Bayliss",
+        "assist": null,
+        "officialAssist": null
+      },
+      {
+        "minute": "19",
+        "team": "Napoli",
+        "scorer": "Pio Esposito",
+        "assist": "Estêvão",
+        "officialAssist": true
+      },
+      {
+        "minute": "42",
+        "team": "Napoli",
+        "scorer": "Pio Esposito",
+        "assist": "Estêvão",
+        "officialAssist": true
+      },
+      {
+        "minute": "60",
+        "team": "Napoli",
+        "scorer": "Pio Esposito",
+        "assist": "João Neves",
+        "officialAssist": true
+      },
+      {
+        "minute": "71",
+        "team": "Napoli",
+        "scorer": "Maximilian Beier",
+        "assist": "Pio Esposito",
+        "officialAssist": true
+      },
+      {
+        "minute": "90+3",
+        "team": "Napoli",
+        "scorer": "Maximilian Beier",
+        "assist": "Pio Esposito",
+        "officialAssist": true
+      }
+    ],
+    "progressed": true,
+    "trophyWon": false,
+    "extraTime": false,
+    "cleanSheet": false,
+    "finalOpponent": null,
+    "finalDate": null,
+    "pioMatch": {
+      "goals": 3,
+      "assists": 2,
+      "goalInvolvements": 5,
+      "teamGoals": 5,
+      "seasonGoalsAfter": 34,
+      "seasonAssistsAfter": 5,
+      "careerGoalsAfter": 178,
+      "careerAssistsAfter": 79
+    },
+    "notes": "Manager explicitly confirmed semifinal, final still to play, full time 5–2. No ratings, shots, xG, lineup, substitutions, official MOTM, final venue or opponent established.",
+    "managerAuthorized": true
+  },
+  "january_2032_player_features": {
+    "month": "2032-01",
+    "status": "covered",
+    "stories": [
+      "pio-three-goals-two-assists-roma-jan2-2032"
+    ],
+    "note": "Character-led performance feature; no fabricated quotes."
   }
 }

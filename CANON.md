@@ -1,3 +1,17 @@
+## 2 JANUARY 2032 — NAPOLI 5–2 ROMA; SUPERCOPPA SEMIFINAL ONLY
+
+FT Napoli 5–2 Roma. HT 2–2. 6′ Matías Soulé, 15′ Bayliss (Roma assists unconfirmed), 19′ and 42′ Pio (both Estêvão), 60′ Pio (Neves), 71′ and 90+3′ Beier (both Pio). Five unanswered goals, Pio 3G2A, direct contribution to every Napoli goal. Manager explicitly corrected: SEMIFINAL, final remains to be played; no trophy awarded, final date/opponent/venue unknown. Calendar designates Napoli home; actual stadium unknown. No invented shots, xG, ratings, substitutions, XI or official award. Club season Pio 34G5A, career 178G79A; Beier 8G11A, career 141G101A; Estêvão 4G9A, career 7G16A; Neves 4G5A, career 11G14A. Corrected earlier live verbal slip: Estêvão assisted, did not score vs Roma. Manager authorized missing stories. Six articles including semifinal, Pio feature, Bellandi, Bologna, December and January preview. No private staff goals or invented manager quotes. Prior Christmas edition compiled aa9d9ee65e9c71673aeff5b19b921b729dc54de9: 914 articles, 208 results, legacyErrors empty.
+
+## 1 JANUARY 2032 — VERIFIED TOP SIX AND JANUARY SCHEDULE
+
+Manager screenshot top six all P17: SSC Napoli 43pts (14W 1D 2L, 45 GF 14 GA, GD 31); Fiorentina 37pts (12W 1D 4L, 33 GF 15 GA, GD 18); Torino 34pts (10W 4D 3L, 30 GF 18 GA, GD 12); Milano FC 34pts (10W 4D 3L, 28 GF 17 GA, GD 11); Juventus 34pts (10W 4D 3L, 29 GF 19 GA, GD 10); Bergamo Calcio 31pts (9W 4D 4L, 26 GF 20 GA, GD 6). Napoli first, six clear of Fiorentina. Initial nine fixtures: Roma semifinal 2 Jan home designation, Genoa 7 H, Sampdoria 11 A, Latium 14 A, Palermo 17 H, Dortmund UCL 20 H, 25 A league crest appears Como (provisional), 28 A UCL opponent not confirmed, Bergamo 31 H. Final adds pending fixture; no invented date or opponent. UCL P6 W5 D0 L1 GF14 GA3 GD+11 15pts unchanged. No international fixture confirmed.
+
+## 27 DECEMBER 2031 — BOLOGNA 2–1 NAPOLI
+
+HT 0–0. Openda 47′ and 90+1′ (assists unknown); Pio 87′ (Beier). FT 1–2 away, second league defeat. No defensive sequence or other stats confirmed. League P17 W14 D1 L2 GF45 GA14 GD+31 43pts. December P6 W5 L1 GF14 GA4, three clean sheets, Pio seven club goals, Beier six assists. Pio 31G3A, 175G77A career; Beier 6G11A, 139G101A career at month end. Both league defeats late winners (Bergamo 89′, Bologna 90+1′); do not invent shared cause.
+
+---
+
 ## 21 DECEMBER 2031 — NAPOLI 3–1 JUVENTUS; BOTH ESPOSITOS SCORE, TWO MILESTONES
 
 FT 3–1, HT 1–1. 23′ Pio (Beier; manager's elliptical confirmation in milestone context), 32′ Bernardo Lima (screamer outside area; assist unknown), 53′ Pio hits post and Estêvão buries rebound **no official assist**, 81′ Sebastiano (McTominay). Pio 30G3A competitive club this season, career 174G77A (251 contributions). Beier 6G10A season, 139G100A career. Serie A P16 W14 D1 L1 GF44 GA12 GD+32 43pts, rank unknown. UCL unchanged P6 W5 D0 L1 GF14 GA3 GD+11 15pts. December five wins GF13 GA2, three clean sheets, Pio six goals, Beier five assists. Next Bologna away 27 Dec; no later fixture confirmed. Manager authorizes missing stories after FT. Seven articles incl. reports, midfield analysis, milestone feature, brothers feature, Bellandi balanced opinion; no invented manager quotes or private discussion. Previous edition compiled b74cc6bfba6f5467c398d088d8a6679b804c4656, 907 articles, 205 results, legacyErrors empty. No current publication claim until build verification.
