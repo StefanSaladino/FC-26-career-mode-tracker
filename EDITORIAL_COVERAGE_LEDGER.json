@@ -209,90 +209,73 @@
     }
   ],
   "latest_confirmed_match": {
-    "date": "2032-01-02",
+    "date": "2032-01-07",
     "season": "2031–32",
     "team": "Napoli",
-    "opponent": "Roma",
+    "opponent": "Genoa",
     "venue": "Home",
-    "venueNote": "Calendar designation only; actual stadium not established",
-    "competition": "Supercoppa Italiana",
-    "stage": "Semifinal",
-    "round": "Semifinal",
+    "competition": "Serie A",
     "status": "completed",
-    "score": "5–2",
-    "resultText": "Napoli 5–2 Roma",
+    "score": "5–0",
+    "resultText": "Napoli 5–0 Genoa",
     "goalsFor": 5,
-    "goalsAgainst": 2,
-    "halftime": "Napoli 2–2 Roma",
+    "goalsAgainst": 0,
+    "halftime": "Napoli 2–0 Genoa",
     "events": [
       {
-        "minute": "6",
-        "team": "Roma",
-        "scorer": "Matías Soulé",
-        "assist": null,
-        "officialAssist": null
-      },
-      {
-        "minute": "15",
-        "team": "Roma",
-        "scorer": "Bayliss",
-        "assist": null,
-        "officialAssist": null
-      },
-      {
-        "minute": "19",
+        "minute": "12",
         "team": "Napoli",
-        "scorer": "Pio Esposito",
-        "assist": "Estêvão",
-        "officialAssist": true
+        "scorer": "Mikey Moore",
+        "assist": null,
+        "officialAssist": false,
+        "precedingAction": {
+          "player": "Edoardo Rossetti",
+          "outcome": "initial effort saved",
+          "officialAssist": false
+        }
       },
       {
         "minute": "42",
         "team": "Napoli",
-        "scorer": "Pio Esposito",
+        "scorer": "Maximilian Beier",
+        "assist": "Anton Stach",
+        "officialAssist": true
+      },
+      {
+        "minute": "53",
+        "team": "Napoli",
+        "scorer": "Sebastiano Esposito",
+        "assist": "Edoardo Rossetti",
+        "officialAssist": true
+      },
+      {
+        "minute": "70",
+        "team": "Napoli",
+        "scorer": "Maximilian Beier",
+        "assist": "Victor Hermansen",
+        "officialAssist": true
+      },
+      {
+        "minute": "82",
+        "team": "Napoli",
+        "scorer": "Nico Paz",
         "assist": "Estêvão",
-        "officialAssist": true
-      },
-      {
-        "minute": "60",
-        "team": "Napoli",
-        "scorer": "Pio Esposito",
-        "assist": "João Neves",
-        "officialAssist": true
-      },
-      {
-        "minute": "71",
-        "team": "Napoli",
-        "scorer": "Maximilian Beier",
-        "assist": "Pio Esposito",
-        "officialAssist": true
-      },
-      {
-        "minute": "90+3",
-        "team": "Napoli",
-        "scorer": "Maximilian Beier",
-        "assist": "Pio Esposito",
         "officialAssist": true
       }
     ],
-    "progressed": true,
-    "trophyWon": false,
-    "extraTime": false,
-    "cleanSheet": false,
-    "finalOpponent": null,
-    "finalDate": null,
-    "pioMatch": {
-      "goals": 3,
-      "assists": 2,
-      "goalInvolvements": 5,
-      "teamGoals": 5,
-      "seasonGoalsAfter": 34,
-      "seasonAssistsAfter": 5,
-      "careerGoalsAfter": 178,
-      "careerAssistsAfter": 79
-    },
-    "notes": "Manager explicitly confirmed semifinal, final still to play, full time 5–2. No ratings, shots, xG, lineup, substitutions, official MOTM, final venue or opponent established.",
-    "result": "Napoli 5–2 Roma"
+    "substitutions": [
+      {
+        "minute": "70",
+        "playerOff": "Maximilian Beier",
+        "playerOn": null,
+        "afterGoal": true
+      }
+    ],
+    "pioRested": true,
+    "pioMinutes": 0,
+    "cleanSheet": true,
+    "notes": "Pio rested on bench throughout; no unreported substitutions, xG, ratings or official MOTM.",
+    "result": "Napoli 5–0 Genoa"
   },
   "manager_press": {
     "status": "optional",
@@ -308,8 +291,34 @@
     "may_end": true
   },
   "latest_newsroom_package": {
-    "phase": "27 December 2031–2 January 2032 · Bologna, month review, January and Roma semifinal",
+    "phase": "January 2032 · Inter Supercoppa final, injury, Arsenal interest, Genoa response",
     "status": "Authorised source package; build/deployment separate",
+    "stories": [
+      "napoli-genoa-five-nil-pio-rested-jan7-2032",
+      "beier-paz-genoa-response-jan7-2032",
+      "rossetti-hermansen-stach-seba-genoa-jan7-2032",
+      "bellandi-inter-genoa-response-jan7-2032",
+      "inter-napoli-supercoppa-final-penalties-jan2032",
+      "zaire-emery-injury-supercoppa-final-jan2032",
+      "arsenal-beier-renewed-interest-jan2032"
+    ],
+    "sources": [
+      "stories-inter-genoa-january2032.js",
+      "site-visible-inter-genoa-january2032.js"
+    ],
+    "counts": {
+      "articles": 7,
+      "paragraphs": 55,
+      "topLevel": 64,
+      "threadedReplies": 3,
+      "totalComments": 67
+    },
+    "standards": "Shootout loss separate from match goals; final date and injury diagnosis unknown; no transfer amount or private staff dialogue; Pio rested; rebound no official assist",
+    "imagery": "Previously approved archival illustrations"
+  },
+  "previous_newsroom_package": {
+    "phase": "27 December 2031–2 January 2032 · Bologna, month review, January and Roma semifinal",
+    "status": "Compiled snapshot verified",
     "stories": [
       "napoli-roma-five-two-supercoppa-semifinal-jan2-2032",
       "pio-three-goals-two-assists-roma-jan2-2032",
@@ -330,34 +339,8 @@
       "totalComments": 64
     },
     "standards": "Semifinal qualification only; final TBD; verified top six; two crest identifications provisional/unknown; no private goals or invented quotes",
-    "imagery": "Previously approved archival illustrations"
-  },
-  "previous_newsroom_package": {
-    "phase": "13–21 December 2031 · Parma, Udinese, Juventus",
-    "status": "Compiled snapshot verified",
-    "stories": [
-      "napoli-juventus-three-one-esposito-brothers-dec21-2031",
-      "pio-thirty-beier-hundred-assists-juventus-dec21-2031",
-      "esposito-brothers-score-juventus-dec21-2031",
-      "bellandi-five-december-wins-dec21-2031",
-      "napoli-udinese-cup-pio-beier-subs-dec17-2031",
-      "parma-napoli-three-one-neves-mctominay-dec13-2031",
-      "neves-mctominay-parma-low-block-dec13-2031"
-    ],
-    "sources": [
-      "stories-parma-udinese-juventus-dec2031.js",
-      "site-visible-parma-udinese-juventus-dec2031.js"
-    ],
-    "counts": {
-      "articles": 7,
-      "paragraphs": 61,
-      "topLevel": 68,
-      "threadedReplies": 8,
-      "totalComments": 76
-    },
-    "standards": "Confirmed goal/assist chronology, cup subs, no rebound assist, no invented stats or quotes; private staff discussion excluded",
     "imagery": "Previously approved archival illustrations",
-    "compiledCommit": "aa9d9ee65e9c71673aeff5b19b921b729dc54de9"
+    "compiledCommit": "ab76d563dd18f469a38f9715e74d878f84a4aed5"
   },
   "release_history": [
     {
@@ -787,13 +770,178 @@
         "notes": "Manager explicitly confirmed semifinal, final still to play, full time 5–2. No ratings, shots, xG, lineup, substitutions, official MOTM, final venue or opponent established."
       },
       {
+        "date": null,
+        "dateLabel": "January 2032 · after 2 January and before 7 January",
+        "season": "2031–32",
+        "team": "Napoli",
+        "opponent": "Inter",
+        "venue": null,
+        "competition": "Supercoppa Italiana",
+        "stage": "Final",
+        "round": "Final",
+        "status": "completed",
+        "score": "1–1",
+        "resultText": "Napoli 1–1 Inter (Inter win 3–1 on penalties)",
+        "goalsFor": 1,
+        "goalsAgainst": 1,
+        "halftime": "Napoli 0–1 Inter",
+        "xGAtHalfTime": {
+          "Napoli": null,
+          "Inter": 0.2
+        },
+        "xGFullTime": {
+          "Napoli": null,
+          "Inter": null
+        },
+        "events": [
+          {
+            "minute": "27",
+            "team": "Inter",
+            "scorer": "Sučić",
+            "assist": null,
+            "officialAssist": null,
+            "finish": "Long-range strike"
+          },
+          {
+            "minute": "52",
+            "team": "Napoli",
+            "scorer": "Pio Esposito",
+            "assist": "Mikey Moore",
+            "officialAssist": true
+          }
+        ],
+        "injury": {
+          "player": "Warren Zaïre-Emery",
+          "minute": "24",
+          "forcedOff": true,
+          "replacement": null,
+          "diagnosis": null,
+          "recoveryDuration": null,
+          "status": "Awaiting confirmed assessment",
+          "match": "Supercoppa final vs Inter"
+        },
+        "winner": "Inter",
+        "decision": "Penalties",
+        "penalties": {
+          "Napoli": 1,
+          "Inter": 3
+        },
+        "shootout": [
+          {
+            "round": 1,
+            "team": "Napoli",
+            "player": "Pio Esposito",
+            "outcome": "goal"
+          },
+          {
+            "round": 1,
+            "team": "Inter",
+            "player": "Doué",
+            "outcome": "goal"
+          },
+          {
+            "round": 2,
+            "team": "Napoli",
+            "player": "Maximilian Beier",
+            "outcome": "saved"
+          },
+          {
+            "round": 2,
+            "team": "Inter",
+            "player": "Bonny",
+            "outcome": "goal"
+          },
+          {
+            "round": 3,
+            "team": "Napoli",
+            "player": "Nico Paz",
+            "outcome": "saved"
+          },
+          {
+            "round": 3,
+            "team": "Inter",
+            "player": null,
+            "outcome": "goal"
+          },
+          {
+            "round": 4,
+            "team": "Napoli",
+            "player": "João Neves",
+            "outcome": "saved"
+          }
+        ],
+        "trophyWon": false,
+        "extraTime": null,
+        "cleanSheet": false,
+        "notes": "Exact date, venue, third Inter taker, replacement for Warren, diagnosis, duration, extra-time format, goalkeeper identity, lineup and full-time xG not confirmed. Shootout 1–3, no further kicks required."
+      },
+      {
         "date": "2032-01-07",
+        "season": "2031–32",
         "team": "Napoli",
         "opponent": "Genoa",
         "venue": "Home",
         "competition": "Serie A",
-        "status": "scheduled",
-        "opponentConfirmed": true
+        "status": "completed",
+        "score": "5–0",
+        "resultText": "Napoli 5–0 Genoa",
+        "goalsFor": 5,
+        "goalsAgainst": 0,
+        "halftime": "Napoli 2–0 Genoa",
+        "events": [
+          {
+            "minute": "12",
+            "team": "Napoli",
+            "scorer": "Mikey Moore",
+            "assist": null,
+            "officialAssist": false,
+            "precedingAction": {
+              "player": "Edoardo Rossetti",
+              "outcome": "initial effort saved",
+              "officialAssist": false
+            }
+          },
+          {
+            "minute": "42",
+            "team": "Napoli",
+            "scorer": "Maximilian Beier",
+            "assist": "Anton Stach",
+            "officialAssist": true
+          },
+          {
+            "minute": "53",
+            "team": "Napoli",
+            "scorer": "Sebastiano Esposito",
+            "assist": "Edoardo Rossetti",
+            "officialAssist": true
+          },
+          {
+            "minute": "70",
+            "team": "Napoli",
+            "scorer": "Maximilian Beier",
+            "assist": "Victor Hermansen",
+            "officialAssist": true
+          },
+          {
+            "minute": "82",
+            "team": "Napoli",
+            "scorer": "Nico Paz",
+            "assist": "Estêvão",
+            "officialAssist": true
+          }
+        ],
+        "substitutions": [
+          {
+            "minute": "70",
+            "playerOff": "Maximilian Beier",
+            "playerOn": null,
+            "afterGoal": true
+          }
+        ],
+        "pioRested": true,
+        "pioMinutes": 0,
+        "cleanSheet": true,
+        "notes": "Pio rested on bench throughout; no unreported substitutions, xG, ratings or official MOTM."
       },
       {
         "date": "2032-01-11",
@@ -859,19 +1007,9 @@
         "opponentConfirmed": true
       }
     ],
-    "pendingSupercoppaFinal": {
-      "date": null,
-      "team": "Napoli",
-      "opponent": "Final opponent TBD",
-      "venue": null,
-      "competition": "Supercoppa Italiana",
-      "stage": "Final",
-      "round": "Final",
-      "status": "pending",
-      "opponentConfirmed": false
-    },
-    "nextClub": "Supercoppa final, date and opponent TBD",
-    "nextSerieA": "Genoa home 7 January",
+    "pendingSupercoppaFinal": null,
+    "nextClub": "Sampdoria away 11 January",
+    "nextSerieA": "Sampdoria away 11 January",
     "nextEurope": "Dortmund home 20 January",
     "nextInternational": null
   },
@@ -2591,26 +2729,28 @@
   },
   "latest_league_2031_32": {
     "season": "2031–32",
-    "played": 17,
-    "won": 14,
+    "played": 18,
+    "won": 15,
     "drawn": 1,
     "lost": 2,
-    "goalsFor": 45,
+    "goalsFor": 50,
     "goalsAgainst": 14,
-    "goalDifference": 31,
-    "points": 43,
+    "goalDifference": 36,
+    "points": 46,
     "position": 1,
-    "asOf": "2032-01-01",
-    "lastOpponent": "Bologna",
-    "runnerUp": "Fiorentina",
-    "runnerUpPoints": 37,
-    "leadPoints": 6,
+    "asOf": "2032-01-07",
+    "lastOpponent": "Genoa",
+    "runnerUp": null,
+    "runnerUpPoints": null,
+    "leadPoints": null,
+    "rivalsAsOf": "2032-01-01",
+    "rivalResultsConfirmed": false,
     "competition": "Serie A",
-    "latestResult": "Bologna 2–1 Napoli",
-    "previousResult": "Napoli 3–1 Juventus",
-    "nextOpponent": "Genoa",
-    "nextDate": "2032-01-07",
-    "verifiedTopSix": [
+    "latestResult": "Napoli 5–0 Genoa",
+    "previousResult": "Bologna 2–1 Napoli",
+    "nextOpponent": "Sampdoria",
+    "nextDate": "2032-01-11",
+    "lastVerifiedTopSix": [
       [
         "SSC Napoli",
         17,
@@ -2820,24 +2960,24 @@
     "nextDate": "2032-01-20"
   },
   "latest_club_contributions_2031_32": {
-    "asOf": "2032-01-02",
+    "asOf": "2032-01-07",
     "scope": "Competitive Napoli club only, no Italy or shootouts",
     "clubSeason": {
       "Pio Esposito": [
-        34,
+        35,
         5
       ],
       "Sebastiano Esposito": [
-        4,
+        5,
         3
       ],
       "Mikey Moore": [
-        4,
-        6
+        5,
+        7
       ],
       "Estêvão": [
         4,
-        9
+        10
       ],
       "Warren Zaïre-Emery": [
         2,
@@ -2848,16 +2988,16 @@
         5
       ],
       "Nico Paz": [
-        2,
+        3,
         5
       ],
       "Maximilian Beier": [
-        8,
+        10,
         11
       ],
       "Anton Stach": [
         0,
-        2
+        3
       ],
       "Scott McTominay": [
         2,
@@ -2869,7 +3009,7 @@
       ],
       "Edoardo Rossetti": [
         0,
-        5
+        6
       ],
       "Alphonso Davies": [
         2,
@@ -2878,28 +3018,32 @@
       "Riccardo Calafiori": [
         0,
         2
+      ],
+      "Victor Hermansen": [
+        0,
+        1
       ]
     },
     "totals": [
       [
         "Pio Esposito",
-        34,
+        35,
         5
       ],
       [
         "Sebastiano Esposito",
-        4,
+        5,
         3
       ],
       [
         "Mikey Moore",
-        4,
-        6
+        5,
+        7
       ],
       [
         "Estêvão",
         4,
-        9
+        10
       ],
       [
         "Warren Zaïre-Emery",
@@ -2913,18 +3057,18 @@
       ],
       [
         "Nico Paz",
-        2,
+        3,
         5
       ],
       [
         "Maximilian Beier",
-        8,
+        10,
         11
       ],
       [
         "Anton Stach",
         0,
-        2
+        3
       ],
       [
         "Scott McTominay",
@@ -2939,7 +3083,7 @@
       [
         "Edoardo Rossetti",
         0,
-        5
+        6
       ],
       [
         "Alphonso Davies",
@@ -2950,24 +3094,29 @@
         "Riccardo Calafiori",
         0,
         2
+      ],
+      [
+        "Victor Hermansen",
+        0,
+        1
       ]
     ],
     "careerConfirmed": {
       "Pio Esposito": [
-        178,
+        179,
         79
       ],
       "Maximilian Beier": [
-        141,
+        143,
         101
       ],
       "Nico Paz": [
-        22,
+        23,
         30
       ],
       "Mikey Moore": [
-        21,
-        34
+        22,
+        35
       ],
       "Giacomo Raspadori": [
         15,
@@ -3007,11 +3156,11 @@
       ],
       "Anton Stach": [
         5,
-        10
+        11
       ],
       "Estêvão": [
         7,
-        16
+        17
       ],
       "Lirim Hasa": [
         2,
@@ -3031,7 +3180,7 @@
       ],
       "Edoardo Rossetti": [
         2,
-        5
+        6
       ],
       "Alessandro Buongiorno": [
         1,
@@ -3098,11 +3247,15 @@
         0
       ],
       "Sebastiano Esposito": [
-        4,
+        5,
         3
+      ],
+      "Victor Hermansen": [
+        0,
+        1
       ]
     },
-    "notes": "Bologna and Roma official goals/assists only."
+    "notes": "Inter and Genoa official contributions only; Hermansen prior totals unestablished."
   },
   "latest_academy_2031_32": {
     "snapshotPeriod": "September 2031 after Inter match, exact calendar day unknown",
@@ -3964,6 +4117,32 @@
         "totalComments": 64
       },
       "standards": "Semifinal qualification only; final TBD; verified top six; two crest identifications provisional/unknown; no private goals or invented quotes",
+      "imagery": "Previously approved archival illustrations"
+    },
+    {
+      "phase": "January 2032 · Inter Supercoppa final, injury, Arsenal interest, Genoa response",
+      "status": "Authorised source package; build/deployment separate",
+      "stories": [
+        "napoli-genoa-five-nil-pio-rested-jan7-2032",
+        "beier-paz-genoa-response-jan7-2032",
+        "rossetti-hermansen-stach-seba-genoa-jan7-2032",
+        "bellandi-inter-genoa-response-jan7-2032",
+        "inter-napoli-supercoppa-final-penalties-jan2032",
+        "zaire-emery-injury-supercoppa-final-jan2032",
+        "arsenal-beier-renewed-interest-jan2032"
+      ],
+      "sources": [
+        "stories-inter-genoa-january2032.js",
+        "site-visible-inter-genoa-january2032.js"
+      ],
+      "counts": {
+        "articles": 7,
+        "paragraphs": 55,
+        "topLevel": 64,
+        "threadedReplies": 3,
+        "totalComments": 67
+      },
+      "standards": "Shootout loss separate from match goals; final date and injury diagnosis unknown; no transfer amount or private staff dialogue; Pio rested; rebound no official assist",
       "imagery": "Previously approved archival illustrations"
     }
   ],
@@ -5032,8 +5211,224 @@
     "month": "2032-01",
     "status": "covered",
     "stories": [
-      "pio-three-goals-two-assists-roma-jan2-2032"
+      "pio-three-goals-two-assists-roma-jan2-2032",
+      "beier-paz-genoa-response-jan7-2032",
+      "rossetti-hermansen-stach-seba-genoa-jan7-2032"
     ],
     "note": "Character-led performance feature; no fabricated quotes."
+  },
+  "inter_supercoppa_final_jan2032": {
+    "date": null,
+    "dateLabel": "January 2032 · after 2 January and before 7 January",
+    "season": "2031–32",
+    "team": "Napoli",
+    "opponent": "Inter",
+    "venue": null,
+    "competition": "Supercoppa Italiana",
+    "stage": "Final",
+    "round": "Final",
+    "status": "completed",
+    "score": "1–1",
+    "resultText": "Napoli 1–1 Inter (Inter win 3–1 on penalties)",
+    "goalsFor": 1,
+    "goalsAgainst": 1,
+    "halftime": "Napoli 0–1 Inter",
+    "xGAtHalfTime": {
+      "Napoli": null,
+      "Inter": 0.2
+    },
+    "xGFullTime": {
+      "Napoli": null,
+      "Inter": null
+    },
+    "events": [
+      {
+        "minute": "27",
+        "team": "Inter",
+        "scorer": "Sučić",
+        "assist": null,
+        "officialAssist": null,
+        "finish": "Long-range strike"
+      },
+      {
+        "minute": "52",
+        "team": "Napoli",
+        "scorer": "Pio Esposito",
+        "assist": "Mikey Moore",
+        "officialAssist": true
+      }
+    ],
+    "injury": {
+      "player": "Warren Zaïre-Emery",
+      "minute": "24",
+      "forcedOff": true,
+      "replacement": null,
+      "diagnosis": null,
+      "recoveryDuration": null,
+      "status": "Awaiting confirmed assessment",
+      "match": "Supercoppa final vs Inter"
+    },
+    "winner": "Inter",
+    "decision": "Penalties",
+    "penalties": {
+      "Napoli": 1,
+      "Inter": 3
+    },
+    "shootout": [
+      {
+        "round": 1,
+        "team": "Napoli",
+        "player": "Pio Esposito",
+        "outcome": "goal"
+      },
+      {
+        "round": 1,
+        "team": "Inter",
+        "player": "Doué",
+        "outcome": "goal"
+      },
+      {
+        "round": 2,
+        "team": "Napoli",
+        "player": "Maximilian Beier",
+        "outcome": "saved"
+      },
+      {
+        "round": 2,
+        "team": "Inter",
+        "player": "Bonny",
+        "outcome": "goal"
+      },
+      {
+        "round": 3,
+        "team": "Napoli",
+        "player": "Nico Paz",
+        "outcome": "saved"
+      },
+      {
+        "round": 3,
+        "team": "Inter",
+        "player": null,
+        "outcome": "goal"
+      },
+      {
+        "round": 4,
+        "team": "Napoli",
+        "player": "João Neves",
+        "outcome": "saved"
+      }
+    ],
+    "trophyWon": false,
+    "extraTime": null,
+    "cleanSheet": false,
+    "notes": "Exact date, venue, third Inter taker, replacement for Warren, diagnosis, duration, extra-time format, goalkeeper identity, lineup and full-time xG not confirmed. Shootout 1–3, no further kicks required.",
+    "managerAuthorized": true
+  },
+  "zaire_emery_injury_jan2032": {
+    "player": "Warren Zaïre-Emery",
+    "minute": "24",
+    "forcedOff": true,
+    "replacement": null,
+    "diagnosis": null,
+    "recoveryDuration": null,
+    "status": "Awaiting confirmed assessment",
+    "match": "Supercoppa final vs Inter"
+  },
+  "arsenal_beier_interest_jan2032": {
+    "player": "Maximilian Beier",
+    "club": "Arsenal",
+    "status": "Renewed approach; no agreement confirmed",
+    "date": null,
+    "period": "January 2032 before Genoa",
+    "offerAmount": null,
+    "completed": false
+  },
+  "genoa_jan7_2032": {
+    "date": "2032-01-07",
+    "season": "2031–32",
+    "team": "Napoli",
+    "opponent": "Genoa",
+    "venue": "Home",
+    "competition": "Serie A",
+    "status": "completed",
+    "score": "5–0",
+    "resultText": "Napoli 5–0 Genoa",
+    "goalsFor": 5,
+    "goalsAgainst": 0,
+    "halftime": "Napoli 2–0 Genoa",
+    "events": [
+      {
+        "minute": "12",
+        "team": "Napoli",
+        "scorer": "Mikey Moore",
+        "assist": null,
+        "officialAssist": false,
+        "precedingAction": {
+          "player": "Edoardo Rossetti",
+          "outcome": "initial effort saved",
+          "officialAssist": false
+        }
+      },
+      {
+        "minute": "42",
+        "team": "Napoli",
+        "scorer": "Maximilian Beier",
+        "assist": "Anton Stach",
+        "officialAssist": true
+      },
+      {
+        "minute": "53",
+        "team": "Napoli",
+        "scorer": "Sebastiano Esposito",
+        "assist": "Edoardo Rossetti",
+        "officialAssist": true
+      },
+      {
+        "minute": "70",
+        "team": "Napoli",
+        "scorer": "Maximilian Beier",
+        "assist": "Victor Hermansen",
+        "officialAssist": true
+      },
+      {
+        "minute": "82",
+        "team": "Napoli",
+        "scorer": "Nico Paz",
+        "assist": "Estêvão",
+        "officialAssist": true
+      }
+    ],
+    "substitutions": [
+      {
+        "minute": "70",
+        "playerOff": "Maximilian Beier",
+        "playerOn": null,
+        "afterGoal": true
+      }
+    ],
+    "pioRested": true,
+    "pioMinutes": 0,
+    "cleanSheet": true,
+    "notes": "Pio rested on bench throughout; no unreported substitutions, xG, ratings or official MOTM.",
+    "leagueAfter": {
+      "season": "2031–32",
+      "played": 18,
+      "won": 15,
+      "drawn": 1,
+      "lost": 2,
+      "goalsFor": 50,
+      "goalsAgainst": 14,
+      "goalDifference": 36,
+      "points": 46,
+      "position": 1,
+      "asOf": "2032-01-07",
+      "lastOpponent": "Genoa",
+      "runnerUp": null,
+      "runnerUpPoints": null,
+      "leadPoints": null,
+      "rivalsAsOf": "2032-01-01",
+      "rivalResultsConfirmed": false
+    },
+    "managerAuthorized": true
   }
 }
