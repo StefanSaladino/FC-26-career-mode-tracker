@@ -209,73 +209,37 @@
     }
   ],
   "latest_confirmed_match": {
-    "date": "2032-01-07",
+    "date": "2032-01-11",
     "season": "2031–32",
     "team": "Napoli",
-    "opponent": "Genoa",
-    "venue": "Home",
+    "opponent": "Sampdoria",
+    "venue": "Away",
     "competition": "Serie A",
     "status": "completed",
-    "score": "5–0",
-    "resultText": "Napoli 5–0 Genoa",
-    "goalsFor": 5,
+    "score": "2–0",
+    "resultText": "Sampdoria 0–2 Napoli",
+    "goalsFor": 2,
     "goalsAgainst": 0,
-    "halftime": "Napoli 2–0 Genoa",
+    "halftime": "Sampdoria 0–0 Napoli",
     "events": [
       {
-        "minute": "12",
-        "team": "Napoli",
-        "scorer": "Mikey Moore",
-        "assist": null,
-        "officialAssist": false,
-        "precedingAction": {
-          "player": "Edoardo Rossetti",
-          "outcome": "initial effort saved",
-          "officialAssist": false
-        }
-      },
-      {
-        "minute": "42",
-        "team": "Napoli",
-        "scorer": "Maximilian Beier",
-        "assist": "Anton Stach",
-        "officialAssist": true
-      },
-      {
-        "minute": "53",
-        "team": "Napoli",
-        "scorer": "Sebastiano Esposito",
-        "assist": "Edoardo Rossetti",
-        "officialAssist": true
-      },
-      {
         "minute": "70",
         "team": "Napoli",
         "scorer": "Maximilian Beier",
-        "assist": "Victor Hermansen",
+        "assist": "Pio Esposito",
         "officialAssist": true
       },
       {
-        "minute": "82",
+        "minute": "90",
         "team": "Napoli",
-        "scorer": "Nico Paz",
-        "assist": "Estêvão",
+        "scorer": "Edoardo Rossetti",
+        "assist": "João Neves",
         "officialAssist": true
       }
     ],
-    "substitutions": [
-      {
-        "minute": "70",
-        "playerOff": "Maximilian Beier",
-        "playerOn": null,
-        "afterGoal": true
-      }
-    ],
-    "pioRested": true,
-    "pioMinutes": 0,
     "cleanSheet": true,
-    "notes": "Pio rested on bench throughout; no unreported substitutions, xG, ratings or official MOTM.",
-    "result": "Napoli 5–0 Genoa"
+    "notes": "First goal at 70′ implies HT 0–0; no other match data, lineup, ratings or substitutions established.",
+    "result": "Sampdoria 0–2 Napoli"
   },
   "manager_press": {
     "status": "optional",
@@ -291,8 +255,34 @@
     "may_end": true
   },
   "latest_newsroom_package": {
-    "phase": "January 2032 · Inter Supercoppa final, injury, Arsenal interest, Genoa response",
+    "phase": "January 2032 · Manager of the Year, Sampdoria, academy promotions/loans, Warren return, Milan interest",
     "status": "Authorised source package; build/deployment separate",
+    "stories": [
+      "saladino-manager-of-year-announced-jan2032",
+      "bellandi-manager-award-legacy-jan2032",
+      "sampdoria-napoli-two-nil-beier-rossetti-jan11-2032",
+      "rossetti-first-season-goal-sampdoria-jan11-2032",
+      "castiello-balde-promoted-loaned-jan2032",
+      "milan-mctominay-approach-jan2032",
+      "zaire-emery-return-jan2032"
+    ],
+    "sources": [
+      "stories-award-sampdoria-january2032.js",
+      "site-visible-award-sampdoria-january2032.js"
+    ],
+    "counts": {
+      "articles": 7,
+      "paragraphs": 54,
+      "topLevel": 62,
+      "threadedReplies": 3,
+      "totalComments": 65
+    },
+    "standards": "No invented official award year/body, no private quotes/fees, no completed transfer, old academy ratings historical",
+    "imagery": "Previously approved archival illustrations"
+  },
+  "previous_newsroom_package": {
+    "phase": "January 2032 · Inter Supercoppa final, injury, Arsenal interest, Genoa response",
+    "status": "Compiled snapshot verified",
     "stories": [
       "napoli-genoa-five-nil-pio-rested-jan7-2032",
       "beier-paz-genoa-response-jan7-2032",
@@ -314,33 +304,8 @@
       "totalComments": 67
     },
     "standards": "Shootout loss separate from match goals; final date and injury diagnosis unknown; no transfer amount or private staff dialogue; Pio rested; rebound no official assist",
-    "imagery": "Previously approved archival illustrations"
-  },
-  "previous_newsroom_package": {
-    "phase": "27 December 2031–2 January 2032 · Bologna, month review, January and Roma semifinal",
-    "status": "Compiled snapshot verified",
-    "stories": [
-      "napoli-roma-five-two-supercoppa-semifinal-jan2-2032",
-      "pio-three-goals-two-assists-roma-jan2-2032",
-      "bellandi-bologna-roma-two-defensive-lessons-jan2-2032",
-      "bologna-napoli-openda-stoppage-time-dec27-2031",
-      "napoli-december-review-2031",
-      "napoli-january-2032-fixture-preview"
-    ],
-    "sources": [
-      "stories-bologna-roma-january2032.js",
-      "site-visible-bologna-roma-january2032.js"
-    ],
-    "counts": {
-      "articles": 6,
-      "paragraphs": 53,
-      "topLevel": 57,
-      "threadedReplies": 7,
-      "totalComments": 64
-    },
-    "standards": "Semifinal qualification only; final TBD; verified top six; two crest identifications provisional/unknown; no private goals or invented quotes",
     "imagery": "Previously approved archival illustrations",
-    "compiledCommit": "ab76d563dd18f469a38f9715e74d878f84a4aed5"
+    "compiledCommit": "4b406b5b35cbd63d4e4f24ca077210664e1a5c26"
   },
   "release_history": [
     {
@@ -945,12 +910,35 @@
       },
       {
         "date": "2032-01-11",
+        "season": "2031–32",
         "team": "Napoli",
         "opponent": "Sampdoria",
         "venue": "Away",
         "competition": "Serie A",
-        "status": "scheduled",
-        "opponentConfirmed": true
+        "status": "completed",
+        "score": "2–0",
+        "resultText": "Sampdoria 0–2 Napoli",
+        "goalsFor": 2,
+        "goalsAgainst": 0,
+        "halftime": "Sampdoria 0–0 Napoli",
+        "events": [
+          {
+            "minute": "70",
+            "team": "Napoli",
+            "scorer": "Maximilian Beier",
+            "assist": "Pio Esposito",
+            "officialAssist": true
+          },
+          {
+            "minute": "90",
+            "team": "Napoli",
+            "scorer": "Edoardo Rossetti",
+            "assist": "João Neves",
+            "officialAssist": true
+          }
+        ],
+        "cleanSheet": true,
+        "notes": "First goal at 70′ implies HT 0–0; no other match data, lineup, ratings or substitutions established."
       },
       {
         "date": "2032-01-14",
@@ -1008,8 +996,8 @@
       }
     ],
     "pendingSupercoppaFinal": null,
-    "nextClub": "Sampdoria away 11 January",
-    "nextSerieA": "Sampdoria away 11 January",
+    "nextClub": "Latium away 14 January",
+    "nextSerieA": "Latium away 14 January",
     "nextEurope": "Dortmund home 20 January",
     "nextInternational": null
   },
@@ -2729,27 +2717,27 @@
   },
   "latest_league_2031_32": {
     "season": "2031–32",
-    "played": 18,
-    "won": 15,
+    "played": 19,
+    "won": 16,
     "drawn": 1,
     "lost": 2,
-    "goalsFor": 50,
+    "goalsFor": 52,
     "goalsAgainst": 14,
-    "goalDifference": 36,
-    "points": 46,
+    "goalDifference": 38,
+    "points": 49,
     "position": 1,
-    "asOf": "2032-01-07",
-    "lastOpponent": "Genoa",
+    "asOf": "2032-01-11",
+    "lastOpponent": "Sampdoria",
     "runnerUp": null,
     "runnerUpPoints": null,
     "leadPoints": null,
     "rivalsAsOf": "2032-01-01",
     "rivalResultsConfirmed": false,
     "competition": "Serie A",
-    "latestResult": "Napoli 5–0 Genoa",
-    "previousResult": "Bologna 2–1 Napoli",
-    "nextOpponent": "Sampdoria",
-    "nextDate": "2032-01-11",
+    "latestResult": "Sampdoria 0–2 Napoli",
+    "previousResult": "Napoli 5–0 Genoa",
+    "nextOpponent": "Latium",
+    "nextDate": "2032-01-14",
     "lastVerifiedTopSix": [
       [
         "SSC Napoli",
@@ -2960,12 +2948,12 @@
     "nextDate": "2032-01-20"
   },
   "latest_club_contributions_2031_32": {
-    "asOf": "2032-01-07",
+    "asOf": "2032-01-11",
     "scope": "Competitive Napoli club only, no Italy or shootouts",
     "clubSeason": {
       "Pio Esposito": [
         35,
-        5
+        6
       ],
       "Sebastiano Esposito": [
         5,
@@ -2985,14 +2973,14 @@
       ],
       "João Neves": [
         4,
-        5
+        6
       ],
       "Nico Paz": [
         3,
         5
       ],
       "Maximilian Beier": [
-        10,
+        11,
         11
       ],
       "Anton Stach": [
@@ -3008,7 +2996,7 @@
         0
       ],
       "Edoardo Rossetti": [
-        0,
+        1,
         6
       ],
       "Alphonso Davies": [
@@ -3028,7 +3016,7 @@
       [
         "Pio Esposito",
         35,
-        5
+        6
       ],
       [
         "Sebastiano Esposito",
@@ -3053,7 +3041,7 @@
       [
         "João Neves",
         4,
-        5
+        6
       ],
       [
         "Nico Paz",
@@ -3062,7 +3050,7 @@
       ],
       [
         "Maximilian Beier",
-        10,
+        11,
         11
       ],
       [
@@ -3082,7 +3070,7 @@
       ],
       [
         "Edoardo Rossetti",
-        0,
+        1,
         6
       ],
       [
@@ -3104,10 +3092,10 @@
     "careerConfirmed": {
       "Pio Esposito": [
         179,
-        79
+        80
       ],
       "Maximilian Beier": [
-        143,
+        144,
         101
       ],
       "Nico Paz": [
@@ -3144,7 +3132,7 @@
       ],
       "João Neves": [
         11,
-        14
+        15
       ],
       "Warren Zaïre-Emery": [
         8,
@@ -3179,7 +3167,7 @@
         0
       ],
       "Edoardo Rossetti": [
-        2,
+        3,
         6
       ],
       "Alessandro Buongiorno": [
@@ -3255,19 +3243,21 @@
         1
       ]
     },
-    "notes": "Inter and Genoa official contributions only; Hermansen prior totals unestablished."
+    "notes": "Sampdoria official contributions only."
   },
   "latest_academy_2031_32": {
-    "snapshotPeriod": "September 2031 after Inter match, exact calendar day unknown",
+    "snapshotPeriod": "January 2032 status update from September census",
     "source": "Two manager screenshots of Youth Squad",
-    "status": "14 academy names, ages, positions, current OVR, POT ranges and Dynamic plans screenshot-confirmed",
-    "playerCount": 14,
+    "status": "12 remaining from prior census; no updated ratings",
+    "playerCount": 12,
     "players": [
       {
         "name": "V. Gatti",
         "position": "GK",
         "age": 17,
         "overall": 61,
+        "potentialMin": 84,
+        "potentialMax": 90,
         "potentialRange": "84–90",
         "plan": "Dynamic"
       },
@@ -3276,6 +3266,8 @@
         "position": "CB",
         "age": 15,
         "overall": 57,
+        "potentialMin": 75,
+        "potentialMax": 91,
         "potentialRange": "75–91",
         "plan": "Dynamic"
       },
@@ -3284,6 +3276,8 @@
         "position": "CB",
         "age": 14,
         "overall": 53,
+        "potentialMin": 69,
+        "potentialMax": 87,
         "potentialRange": "69–87",
         "plan": "Dynamic"
       },
@@ -3292,6 +3286,8 @@
         "position": "RB",
         "age": 16,
         "overall": 59,
+        "potentialMin": 75,
+        "potentialMax": 89,
         "potentialRange": "75–89",
         "plan": "Dynamic"
       },
@@ -3300,15 +3296,9 @@
         "position": "CM",
         "age": 16,
         "overall": 56,
+        "potentialMin": 79,
+        "potentialMax": 85,
         "potentialRange": "79–85",
-        "plan": "Dynamic"
-      },
-      {
-        "name": "D. Castiello",
-        "position": "CM",
-        "age": 16,
-        "overall": 58,
-        "potentialRange": "92–94",
         "plan": "Dynamic"
       },
       {
@@ -3316,6 +3306,8 @@
         "position": "CAM",
         "age": 17,
         "overall": 63,
+        "potentialMin": 72,
+        "potentialMax": 78,
         "potentialRange": "72–78",
         "plan": "Dynamic"
       },
@@ -3324,15 +3316,9 @@
         "position": "CAM",
         "age": 16,
         "overall": 57,
+        "potentialMin": 79,
+        "potentialMax": 85,
         "potentialRange": "79–85",
-        "plan": "Dynamic"
-      },
-      {
-        "name": "C. Baldé",
-        "position": "CAM",
-        "age": 17,
-        "overall": 64,
-        "potentialRange": "87–93",
         "plan": "Dynamic"
       },
       {
@@ -3340,6 +3326,8 @@
         "position": "CAM",
         "age": 16,
         "overall": 60,
+        "potentialMin": 80,
+        "potentialMax": 86,
         "potentialRange": "80–86",
         "plan": "Dynamic"
       },
@@ -3348,6 +3336,8 @@
         "position": "RM",
         "age": 16,
         "overall": 58,
+        "potentialMin": 79,
+        "potentialMax": 85,
         "potentialRange": "79–85",
         "plan": "Dynamic"
       },
@@ -3356,6 +3346,8 @@
         "position": "RM",
         "age": 16,
         "overall": 60,
+        "potentialMin": 88,
+        "potentialMax": 94,
         "potentialRange": "88–94",
         "plan": "Dynamic"
       },
@@ -3364,6 +3356,8 @@
         "position": "LW",
         "age": 15,
         "overall": 55,
+        "potentialMin": 83,
+        "potentialMax": 89,
         "potentialRange": "83–89",
         "plan": "Dynamic"
       },
@@ -3372,6 +3366,8 @@
         "position": "LW",
         "age": 15,
         "overall": 58,
+        "potentialMin": 84,
+        "potentialMax": 90,
         "potentialRange": "84–90",
         "plan": "Dynamic"
       }
@@ -3384,12 +3380,55 @@
     "publicRosterNationality": false,
     "historicalAcademyPreserved": true,
     "academySeparatedFromSeniorAndLoans": true,
-    "currentSeniorSquadUnchanged": true,
-    "newsroomPublication": false,
+    "currentSeniorSquadUnchanged": false,
+    "newsroomPublication": true,
     "sourceFiles": [
       "site-visible-academy-sep2031.js",
       "CANON.md",
       "EDITORIAL_COVERAGE_LEDGER.json"
+    ],
+    "historicalSeptemberPlayerCount": 14,
+    "promotedLoaned": [
+      {
+        "name": "D. Castiello",
+        "position": "CM",
+        "promoted": true,
+        "onLoan": true,
+        "destination": null,
+        "duration": null,
+        "buyOption": null,
+        "date": null,
+        "period": "January 2032",
+        "age": null,
+        "overall": null,
+        "lastAcademyAssessment": {
+          "asOf": "September 2031",
+          "age": 16,
+          "overall": 58,
+          "potentialRange": "92–94"
+        },
+        "status": "Promoted then loaned out"
+      },
+      {
+        "name": "C. Baldé",
+        "position": "CAM",
+        "promoted": true,
+        "onLoan": true,
+        "destination": null,
+        "duration": null,
+        "buyOption": null,
+        "date": null,
+        "period": "January 2032",
+        "age": null,
+        "overall": null,
+        "lastAcademyAssessment": {
+          "asOf": "September 2031",
+          "age": 17,
+          "overall": 64,
+          "potentialRange": "87–93"
+        },
+        "status": "Promoted then loaned out"
+      }
     ]
   },
   "pending_newsroom_after_arsenal": {
@@ -4143,6 +4182,32 @@
         "totalComments": 67
       },
       "standards": "Shootout loss separate from match goals; final date and injury diagnosis unknown; no transfer amount or private staff dialogue; Pio rested; rebound no official assist",
+      "imagery": "Previously approved archival illustrations"
+    },
+    {
+      "phase": "January 2032 · Manager of the Year, Sampdoria, academy promotions/loans, Warren return, Milan interest",
+      "status": "Authorised source package; build/deployment separate",
+      "stories": [
+        "saladino-manager-of-year-announced-jan2032",
+        "bellandi-manager-award-legacy-jan2032",
+        "sampdoria-napoli-two-nil-beier-rossetti-jan11-2032",
+        "rossetti-first-season-goal-sampdoria-jan11-2032",
+        "castiello-balde-promoted-loaned-jan2032",
+        "milan-mctominay-approach-jan2032",
+        "zaire-emery-return-jan2032"
+      ],
+      "sources": [
+        "stories-award-sampdoria-january2032.js",
+        "site-visible-award-sampdoria-january2032.js"
+      ],
+      "counts": {
+        "articles": 7,
+        "paragraphs": 54,
+        "topLevel": 62,
+        "threadedReplies": 3,
+        "totalComments": 65
+      },
+      "standards": "No invented official award year/body, no private quotes/fees, no completed transfer, old academy ratings historical",
       "imagery": "Previously approved archival illustrations"
     }
   ],
@@ -5213,7 +5278,8 @@
     "stories": [
       "pio-three-goals-two-assists-roma-jan2-2032",
       "beier-paz-genoa-response-jan7-2032",
-      "rossetti-hermansen-stach-seba-genoa-jan7-2032"
+      "rossetti-hermansen-stach-seba-genoa-jan7-2032",
+      "rossetti-first-season-goal-sampdoria-jan11-2032"
     ],
     "note": "Character-led performance feature; no fabricated quotes."
   },
@@ -5430,5 +5496,136 @@
       "rivalResultsConfirmed": false
     },
     "managerAuthorized": true
+  },
+  "manager_award_jan2032": {
+    "award": "Manager of the Year",
+    "recipient": "Stefan Saladino",
+    "club": "SSC Napoli",
+    "announcementPeriod": "January 2032",
+    "announcedAfter": "11 January 2032 Sampdoria away league match",
+    "verified": true,
+    "awardYear": null,
+    "awardingBody": null,
+    "nominees": null,
+    "voteTotals": null,
+    "contextYear": 2031,
+    "notes": "Award confirmed in conversation and screenshot. Formal edition and body not established; 2031 achievements are context, not official award year."
+  },
+  "sampdoria_jan11_2032": {
+    "date": "2032-01-11",
+    "season": "2031–32",
+    "team": "Napoli",
+    "opponent": "Sampdoria",
+    "venue": "Away",
+    "competition": "Serie A",
+    "status": "completed",
+    "score": "2–0",
+    "resultText": "Sampdoria 0–2 Napoli",
+    "goalsFor": 2,
+    "goalsAgainst": 0,
+    "halftime": "Sampdoria 0–0 Napoli",
+    "events": [
+      {
+        "minute": "70",
+        "team": "Napoli",
+        "scorer": "Maximilian Beier",
+        "assist": "Pio Esposito",
+        "officialAssist": true
+      },
+      {
+        "minute": "90",
+        "team": "Napoli",
+        "scorer": "Edoardo Rossetti",
+        "assist": "João Neves",
+        "officialAssist": true
+      }
+    ],
+    "cleanSheet": true,
+    "notes": "First goal at 70′ implies HT 0–0; no other match data, lineup, ratings or substitutions established.",
+    "leagueAfter": {
+      "season": "2031–32",
+      "played": 19,
+      "won": 16,
+      "drawn": 1,
+      "lost": 2,
+      "goalsFor": 52,
+      "goalsAgainst": 14,
+      "goalDifference": 38,
+      "points": 49,
+      "position": 1,
+      "asOf": "2032-01-11",
+      "lastOpponent": "Sampdoria",
+      "runnerUp": null,
+      "runnerUpPoints": null,
+      "leadPoints": null,
+      "rivalsAsOf": "2032-01-01",
+      "rivalResultsConfirmed": false
+    },
+    "managerAuthorized": true
+  },
+  "academy_promotions_loans_jan2032": [
+    {
+      "name": "D. Castiello",
+      "position": "CM",
+      "promoted": true,
+      "onLoan": true,
+      "destination": null,
+      "duration": null,
+      "buyOption": null,
+      "date": null,
+      "period": "January 2032",
+      "age": null,
+      "overall": null,
+      "lastAcademyAssessment": {
+        "asOf": "September 2031",
+        "age": 16,
+        "overall": 58,
+        "potentialRange": "92–94"
+      },
+      "status": "Promoted then loaned out"
+    },
+    {
+      "name": "C. Baldé",
+      "position": "CAM",
+      "promoted": true,
+      "onLoan": true,
+      "destination": null,
+      "duration": null,
+      "buyOption": null,
+      "date": null,
+      "period": "January 2032",
+      "age": null,
+      "overall": null,
+      "lastAcademyAssessment": {
+        "asOf": "September 2031",
+        "age": 17,
+        "overall": 64,
+        "potentialRange": "87–93"
+      },
+      "status": "Promoted then loaned out"
+    }
+  ],
+  "zaire_emery_return_jan2032": {
+    "player": "Warren Zaïre-Emery",
+    "minute": "24",
+    "forcedOff": true,
+    "replacement": null,
+    "diagnosis": null,
+    "recoveryDuration": null,
+    "status": "Returned",
+    "match": "Supercoppa final vs Inter",
+    "returned": true,
+    "returnDate": null,
+    "returnPeriod": "January 2032"
+  },
+  "milan_mctominay_interest_jan2032": {
+    "player": "Scott McTominay",
+    "club": "Milan",
+    "status": "Approach; negotiations ongoing",
+    "completed": false,
+    "agreement": false,
+    "date": null,
+    "period": "January 2032",
+    "publicFee": null
   }
 }
