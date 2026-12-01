@@ -209,37 +209,48 @@
     }
   ],
   "latest_confirmed_match": {
-    "date": "2032-01-11",
+    "date": "2032-01-14",
     "season": "2031–32",
     "team": "Napoli",
-    "opponent": "Sampdoria",
+    "opponent": "Latium",
+    "displayOpponent": "Lazio",
     "venue": "Away",
     "competition": "Serie A",
     "status": "completed",
     "score": "2–0",
-    "resultText": "Sampdoria 0–2 Napoli",
+    "resultText": "Latium 0–2 Napoli",
     "goalsFor": 2,
     "goalsAgainst": 0,
-    "halftime": "Sampdoria 0–0 Napoli",
+    "halftime": "Latium 0–2 Napoli",
     "events": [
       {
-        "minute": "70",
+        "minute": "26",
         "team": "Napoli",
         "scorer": "Maximilian Beier",
-        "assist": "Pio Esposito",
-        "officialAssist": true
+        "assist": "Estêvão",
+        "officialAssist": true,
+        "finish": "Header",
+        "precedingAction": "Estêvão cross"
       },
       {
-        "minute": "90",
+        "minute": null,
+        "period": "First half",
         "team": "Napoli",
-        "scorer": "Edoardo Rossetti",
-        "assist": "João Neves",
-        "officialAssist": true
+        "scorer": "Pio Esposito",
+        "assist": null,
+        "officialAssist": false,
+        "finish": "Volley",
+        "precedingAction": {
+          "cross": "Estêvão",
+          "header": "Alphonso Davies",
+          "save": "Keller",
+          "outcome": "Rebound volley"
+        }
       }
     ],
     "cleanSheet": true,
-    "notes": "First goal at 70′ implies HT 0–0; no other match data, lineup, ratings or substitutions established.",
-    "result": "Sampdoria 0–2 Napoli"
+    "notes": "Second goal exact minute unknown; first half confirmed. No additional match metrics, substitutions or lineups established.",
+    "result": "Latium 0–2 Napoli"
   },
   "manager_press": {
     "status": "optional",
@@ -255,8 +266,33 @@
     "may_end": true
   },
   "latest_newsroom_package": {
-    "phase": "January 2032 · Manager of the Year, Sampdoria, academy promotions/loans, Warren return, Milan interest",
+    "phase": "14 January 2032 · Latium victory, verified top six, Estêvão, Milan talks",
     "status": "Authorised source package; build/deployment separate",
+    "stories": [
+      "napoli-latium-two-nil-beier-pio-jan14-2032",
+      "estevao-crossing-latium-jan14-2032",
+      "napoli-eight-point-lead-matchday20-jan2032",
+      "milan-mctominay-no-agreement-jan14-2032"
+    ],
+    "sources": [
+      "stories-latium-table-january2032.js",
+      "site-visible-latium-table-january2032.js"
+    ],
+    "counts": {
+      "articles": 4,
+      "paragraphs": 31,
+      "topLevel": 35,
+      "threadedReplies": 3,
+      "totalComments": 38
+    },
+    "standards": "Unknown volley minute null, no rebound assist, verified top six only, no private fee/terms",
+    "imagery": "Previously approved archival illustrations",
+    "priorSourcePending": "3eaa43f6c1edec69599c8fe8c2788a85d3f1ba4b",
+    "repair": "Historical September academy prospect validation separated from current 12-player roster"
+  },
+  "previous_newsroom_package": {
+    "phase": "January 2032 · Manager of the Year, Sampdoria, academy promotions/loans, Warren return, Milan interest",
+    "status": "Source committed, compilation not yet verified; historical academy assertion repaired",
     "stories": [
       "saladino-manager-of-year-announced-jan2032",
       "bellandi-manager-award-legacy-jan2032",
@@ -278,34 +314,8 @@
       "totalComments": 65
     },
     "standards": "No invented official award year/body, no private quotes/fees, no completed transfer, old academy ratings historical",
-    "imagery": "Previously approved archival illustrations"
-  },
-  "previous_newsroom_package": {
-    "phase": "January 2032 · Inter Supercoppa final, injury, Arsenal interest, Genoa response",
-    "status": "Compiled snapshot verified",
-    "stories": [
-      "napoli-genoa-five-nil-pio-rested-jan7-2032",
-      "beier-paz-genoa-response-jan7-2032",
-      "rossetti-hermansen-stach-seba-genoa-jan7-2032",
-      "bellandi-inter-genoa-response-jan7-2032",
-      "inter-napoli-supercoppa-final-penalties-jan2032",
-      "zaire-emery-injury-supercoppa-final-jan2032",
-      "arsenal-beier-renewed-interest-jan2032"
-    ],
-    "sources": [
-      "stories-inter-genoa-january2032.js",
-      "site-visible-inter-genoa-january2032.js"
-    ],
-    "counts": {
-      "articles": 7,
-      "paragraphs": 55,
-      "topLevel": 64,
-      "threadedReplies": 3,
-      "totalComments": 67
-    },
-    "standards": "Shootout loss separate from match goals; final date and injury diagnosis unknown; no transfer amount or private staff dialogue; Pio rested; rebound no official assist",
     "imagery": "Previously approved archival illustrations",
-    "compiledCommit": "4b406b5b35cbd63d4e4f24ca077210664e1a5c26"
+    "sourceCommit": "3eaa43f6c1edec69599c8fe8c2788a85d3f1ba4b"
   },
   "release_history": [
     {
@@ -942,12 +952,46 @@
       },
       {
         "date": "2032-01-14",
+        "season": "2031–32",
         "team": "Napoli",
         "opponent": "Latium",
+        "displayOpponent": "Lazio",
         "venue": "Away",
         "competition": "Serie A",
-        "status": "scheduled",
-        "opponentConfirmed": true
+        "status": "completed",
+        "score": "2–0",
+        "resultText": "Latium 0–2 Napoli",
+        "goalsFor": 2,
+        "goalsAgainst": 0,
+        "halftime": "Latium 0–2 Napoli",
+        "events": [
+          {
+            "minute": "26",
+            "team": "Napoli",
+            "scorer": "Maximilian Beier",
+            "assist": "Estêvão",
+            "officialAssist": true,
+            "finish": "Header",
+            "precedingAction": "Estêvão cross"
+          },
+          {
+            "minute": null,
+            "period": "First half",
+            "team": "Napoli",
+            "scorer": "Pio Esposito",
+            "assist": null,
+            "officialAssist": false,
+            "finish": "Volley",
+            "precedingAction": {
+              "cross": "Estêvão",
+              "header": "Alphonso Davies",
+              "save": "Keller",
+              "outcome": "Rebound volley"
+            }
+          }
+        ],
+        "cleanSheet": true,
+        "notes": "Second goal exact minute unknown; first half confirmed. No additional match metrics, substitutions or lineups established."
       },
       {
         "date": "2032-01-17",
@@ -996,8 +1040,8 @@
       }
     ],
     "pendingSupercoppaFinal": null,
-    "nextClub": "Latium away 14 January",
-    "nextSerieA": "Latium away 14 January",
+    "nextClub": "Palermo home 17 January",
+    "nextSerieA": "Palermo home 17 January",
     "nextEurope": "Dortmund home 20 January",
     "nextInternational": null
   },
@@ -2717,93 +2761,93 @@
   },
   "latest_league_2031_32": {
     "season": "2031–32",
-    "played": 19,
-    "won": 16,
+    "played": 20,
+    "won": 17,
     "drawn": 1,
     "lost": 2,
-    "goalsFor": 52,
+    "goalsFor": 54,
     "goalsAgainst": 14,
-    "goalDifference": 38,
-    "points": 49,
+    "goalDifference": 40,
+    "points": 52,
     "position": 1,
-    "asOf": "2032-01-11",
-    "lastOpponent": "Sampdoria",
-    "runnerUp": null,
-    "runnerUpPoints": null,
-    "leadPoints": null,
-    "rivalsAsOf": "2032-01-01",
-    "rivalResultsConfirmed": false,
+    "asOf": "2032-01-14",
+    "lastOpponent": "Latium",
+    "runnerUp": "Fiorentina",
+    "runnerUpPoints": 44,
+    "leadPoints": 8,
+    "rivalsAsOf": "2032-01-14",
+    "rivalResultsConfirmed": true,
     "competition": "Serie A",
-    "latestResult": "Sampdoria 0–2 Napoli",
-    "previousResult": "Napoli 5–0 Genoa",
-    "nextOpponent": "Latium",
-    "nextDate": "2032-01-14",
+    "latestResult": "Latium 0–2 Napoli",
+    "previousResult": "Sampdoria 0–2 Napoli",
+    "nextOpponent": "Palermo",
+    "nextDate": "2032-01-17",
     "lastVerifiedTopSix": [
       [
         "SSC Napoli",
+        20,
         17,
-        14,
         1,
         2,
-        45,
+        54,
         14,
-        31,
-        43
+        40,
+        52
       ],
       [
         "Fiorentina",
-        17,
-        12,
-        1,
+        20,
+        14,
+        2,
         4,
-        33,
-        15,
-        18,
-        37
-      ],
-      [
-        "Torino",
-        17,
-        10,
-        4,
-        3,
-        30,
-        18,
-        12,
-        34
-      ],
-      [
-        "Milano FC",
-        17,
-        10,
-        4,
-        3,
-        28,
-        17,
-        11,
-        34
+        39,
+        16,
+        23,
+        44
       ],
       [
         "Juventus",
-        17,
-        10,
-        4,
+        20,
+        12,
+        5,
         3,
-        29,
-        19,
+        36,
+        21,
+        15,
+        41
+      ],
+      [
+        "Torino",
+        20,
         10,
-        34
+        6,
+        4,
+        33,
+        23,
+        10,
+        36
+      ],
+      [
+        "Milano FC",
+        20,
+        10,
+        6,
+        4,
+        31,
+        22,
+        9,
+        36
       ],
       [
         "Bergamo Calcio",
-        17,
-        9,
-        4,
-        4,
-        26,
         20,
+        9,
         6,
-        31
+        5,
+        33,
+        29,
+        4,
+        33
       ]
     ]
   },
@@ -2948,11 +2992,11 @@
     "nextDate": "2032-01-20"
   },
   "latest_club_contributions_2031_32": {
-    "asOf": "2032-01-11",
+    "asOf": "2032-01-14",
     "scope": "Competitive Napoli club only, no Italy or shootouts",
     "clubSeason": {
       "Pio Esposito": [
-        35,
+        36,
         6
       ],
       "Sebastiano Esposito": [
@@ -2965,7 +3009,7 @@
       ],
       "Estêvão": [
         4,
-        10
+        11
       ],
       "Warren Zaïre-Emery": [
         2,
@@ -2980,7 +3024,7 @@
         5
       ],
       "Maximilian Beier": [
-        11,
+        12,
         11
       ],
       "Anton Stach": [
@@ -3015,7 +3059,7 @@
     "totals": [
       [
         "Pio Esposito",
-        35,
+        36,
         6
       ],
       [
@@ -3031,7 +3075,7 @@
       [
         "Estêvão",
         4,
-        10
+        11
       ],
       [
         "Warren Zaïre-Emery",
@@ -3050,7 +3094,7 @@
       ],
       [
         "Maximilian Beier",
-        11,
+        12,
         11
       ],
       [
@@ -3091,11 +3135,11 @@
     ],
     "careerConfirmed": {
       "Pio Esposito": [
-        179,
+        180,
         80
       ],
       "Maximilian Beier": [
-        144,
+        145,
         101
       ],
       "Nico Paz": [
@@ -3148,7 +3192,7 @@
       ],
       "Estêvão": [
         7,
-        17
+        18
       ],
       "Lirim Hasa": [
         2,
@@ -3243,7 +3287,7 @@
         1
       ]
     },
-    "notes": "Sampdoria official contributions only."
+    "notes": "Latium 26′ assist only, first-half rebound unassisted."
   },
   "latest_academy_2031_32": {
     "snapshotPeriod": "January 2032 status update from September census",
@@ -4209,6 +4253,31 @@
       },
       "standards": "No invented official award year/body, no private quotes/fees, no completed transfer, old academy ratings historical",
       "imagery": "Previously approved archival illustrations"
+    },
+    {
+      "phase": "14 January 2032 · Latium victory, verified top six, Estêvão, Milan talks",
+      "status": "Authorised source package; build/deployment separate",
+      "stories": [
+        "napoli-latium-two-nil-beier-pio-jan14-2032",
+        "estevao-crossing-latium-jan14-2032",
+        "napoli-eight-point-lead-matchday20-jan2032",
+        "milan-mctominay-no-agreement-jan14-2032"
+      ],
+      "sources": [
+        "stories-latium-table-january2032.js",
+        "site-visible-latium-table-january2032.js"
+      ],
+      "counts": {
+        "articles": 4,
+        "paragraphs": 31,
+        "topLevel": 35,
+        "threadedReplies": 3,
+        "totalComments": 38
+      },
+      "standards": "Unknown volley minute null, no rebound assist, verified top six only, no private fee/terms",
+      "imagery": "Previously approved archival illustrations",
+      "priorSourcePending": "3eaa43f6c1edec69599c8fe8c2788a85d3f1ba4b",
+      "repair": "Historical September academy prospect validation separated from current 12-player roster"
     }
   ],
   "lecce_nov9_2031": {
@@ -5621,11 +5690,169 @@
   "milan_mctominay_interest_jan2032": {
     "player": "Scott McTominay",
     "club": "Milan",
-    "status": "Approach; negotiations ongoing",
+    "status": "Approach; discussions unresolved, no agreement",
     "completed": false,
     "agreement": false,
     "date": null,
     "period": "January 2032",
-    "publicFee": null
+    "publicFee": null,
+    "latestUpdate": "After Latium match 14 January 2032"
+  },
+  "latium_jan14_2032": {
+    "date": "2032-01-14",
+    "season": "2031–32",
+    "team": "Napoli",
+    "opponent": "Latium",
+    "displayOpponent": "Lazio",
+    "venue": "Away",
+    "competition": "Serie A",
+    "status": "completed",
+    "score": "2–0",
+    "resultText": "Latium 0–2 Napoli",
+    "goalsFor": 2,
+    "goalsAgainst": 0,
+    "halftime": "Latium 0–2 Napoli",
+    "events": [
+      {
+        "minute": "26",
+        "team": "Napoli",
+        "scorer": "Maximilian Beier",
+        "assist": "Estêvão",
+        "officialAssist": true,
+        "finish": "Header",
+        "precedingAction": "Estêvão cross"
+      },
+      {
+        "minute": null,
+        "period": "First half",
+        "team": "Napoli",
+        "scorer": "Pio Esposito",
+        "assist": null,
+        "officialAssist": false,
+        "finish": "Volley",
+        "precedingAction": {
+          "cross": "Estêvão",
+          "header": "Alphonso Davies",
+          "save": "Keller",
+          "outcome": "Rebound volley"
+        }
+      }
+    ],
+    "cleanSheet": true,
+    "notes": "Second goal exact minute unknown; first half confirmed. No additional match metrics, substitutions or lineups established.",
+    "leagueAfter": {
+      "season": "2031–32",
+      "played": 20,
+      "won": 17,
+      "drawn": 1,
+      "lost": 2,
+      "goalsFor": 54,
+      "goalsAgainst": 14,
+      "goalDifference": 40,
+      "points": 52,
+      "position": 1,
+      "asOf": "2032-01-14",
+      "lastOpponent": "Latium",
+      "runnerUp": "Fiorentina",
+      "runnerUpPoints": 44,
+      "leadPoints": 8,
+      "rivalsAsOf": "2032-01-14",
+      "rivalResultsConfirmed": true
+    },
+    "managerAuthorized": true
+  },
+  "serie_a_standings_jan14_2032": {
+    "asOf": "2032-01-14",
+    "season": "2031–32",
+    "verified": true,
+    "topSixOnly": true,
+    "rows": [
+      [
+        "SSC Napoli",
+        20,
+        17,
+        1,
+        2,
+        54,
+        14,
+        40,
+        52
+      ],
+      [
+        "Fiorentina",
+        20,
+        14,
+        2,
+        4,
+        39,
+        16,
+        23,
+        44
+      ],
+      [
+        "Juventus",
+        20,
+        12,
+        5,
+        3,
+        36,
+        21,
+        15,
+        41
+      ],
+      [
+        "Torino",
+        20,
+        10,
+        6,
+        4,
+        33,
+        23,
+        10,
+        36
+      ],
+      [
+        "Milano FC",
+        20,
+        10,
+        6,
+        4,
+        31,
+        22,
+        9,
+        36
+      ],
+      [
+        "Bergamo Calcio",
+        20,
+        9,
+        6,
+        5,
+        33,
+        29,
+        4,
+        33
+      ]
+    ],
+    "leadPoints": 8,
+    "source": "Manager-provided Serie A standings screenshot after 20 matches",
+    "latestNapoli": {
+      "date": "2032-01-14",
+      "row": [
+        "SSC Napoli",
+        20,
+        17,
+        1,
+        2,
+        54,
+        14,
+        40,
+        52
+      ],
+      "rivalsAsOf": "2032-01-14"
+    },
+    "mixedDates": false,
+    "allTeamsCurrent": false,
+    "topSixCurrent": true
   }
 }

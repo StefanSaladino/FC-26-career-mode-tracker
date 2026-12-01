@@ -1,3 +1,11 @@
+## 14 JANUARY 2032 — LATIUM AWAY, EIGHT-POINT LEAD & MILAN TALKS
+
+Latium (Lazio) 0–2 Napoli, Serie A, away, FT and HT 0–2. 26′ Beier header from Estêvão cross; first-half Pio volley (exact minute unknown) after Estêvão cross, Davies header and Keller save; no official assist on rebound. No lineup, xG, shots, ratings or substitution information established. Three consecutive league wins since Supercoppa final, GF9 GA0, three clean sheets. January competitive P5 W4 D1 (shootout defeat), GF15 GA3, three clean sheets, Pio5G3A, Beier6G. Club season Pio36G6A career180G80A; Beier12G11A career145G101A; Estêvão4G11A career7G18A. No Italy or shootout contamination.
+
+Verified MD20 table screenshot: [["SSC Napoli",20,17,1,2,54,14,40,52],["Fiorentina",20,14,2,4,39,16,23,44],["Juventus",20,12,5,3,36,21,15,41],["Torino",20,10,6,4,33,23,10,36],["Milano FC",20,10,6,4,31,22,9,36],["Bergamo Calcio",20,9,6,5,33,29,4,33]]. Napoli lead Fiorentina by eight, Juventus eleven; lower positions beyond sixth unknown. Napoli P20 W17 D1 L2 GF54 GA14 GD40 points52. Next Palermo home 17 Jan, Dortmund home 20 Jan. Milan approach McTominay remains unresolved; no confirmed agreement, sale or public fee. Warren returned; no medical specifics. Previous award/academy source package 3eaa43f6c1edec69599c8fe8c2788a85d3f1ba4b committed but compiled revision remained d23ae35994d5 at check; historical academy validation repaired to check September snapshot rather than requiring promoted loanees in current academy. Both editions preserved. No confidential discussions or budget published.
+
+---
+
 ## JANUARY 2032 — MANAGER OF THE YEAR, SAMPDORIA, ACADEMY & MIDFIELD UPDATE
 
 Manager of the Year confirmed for Stefan Saladino after Sampdoria fixture, January 2032. Formal award edition/year, awarding body, voting, shortlist and exact date not confirmed. 2031 sporting context: third consecutive UCL, fourth Scudetto, second consecutive treble, August Supercoppa victory, Italy unbeaten qualification 20 points in eight games. No invented quotes or private staff discussions.
