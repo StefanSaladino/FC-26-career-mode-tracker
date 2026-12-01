@@ -1,12 +1,12 @@
 {
-  "revision": "d23ae35994d5",
-  "articles": 927,
-  "results": 212,
+  "revision": "e44811750de8",
+  "articles": 938,
+  "results": 214,
   "seasons": 5,
   "statsAudit": {
     "seasonPio": [
-      35,
-      5
+      36,
+      6
     ],
     "bolognaScore": "Bologna 2–1 Napoli",
     "romaSemifinalScore": "Napoli 5–2 Roma",
@@ -65,6 +65,215 @@
       "recoveryDuration": null,
       "status": "Awaiting confirmed assessment",
       "match": "Supercoppa final vs Inter"
+    },
+    "sampdoriaJanScore": "Sampdoria 0–2 Napoli",
+    "managerOfYear": {
+      "award": "Manager of the Year",
+      "recipient": "Stefan Saladino",
+      "club": "SSC Napoli",
+      "announcementPeriod": "January 2032",
+      "announcedAfter": "11 January 2032 Sampdoria away league match",
+      "verified": true,
+      "awardYear": null,
+      "awardingBody": null,
+      "nominees": null,
+      "voteTotals": null,
+      "contextYear": 2031,
+      "notes": "Award confirmed in conversation and screenshot. Formal edition and body not established; 2031 achievements are context, not official award year."
+    },
+    "promotedAndLoaned": [
+      {
+        "name": "D. Castiello",
+        "position": "CM",
+        "promoted": true,
+        "onLoan": true,
+        "destination": null,
+        "duration": null,
+        "buyOption": null,
+        "date": null,
+        "period": "January 2032",
+        "age": null,
+        "overall": null,
+        "lastAcademyAssessment": {
+          "asOf": "September 2031",
+          "age": 16,
+          "overall": 58,
+          "potentialRange": "92–94"
+        },
+        "status": "Promoted then loaned out"
+      },
+      {
+        "name": "C. Baldé",
+        "position": "CAM",
+        "promoted": true,
+        "onLoan": true,
+        "destination": null,
+        "duration": null,
+        "buyOption": null,
+        "date": null,
+        "period": "January 2032",
+        "age": null,
+        "overall": null,
+        "lastAcademyAssessment": {
+          "asOf": "September 2031",
+          "age": 17,
+          "overall": 64,
+          "potentialRange": "87–93"
+        },
+        "status": "Promoted then loaned out"
+      }
+    ],
+    "warrenReturn": {
+      "player": "Warren Zaïre-Emery",
+      "minute": "24",
+      "forcedOff": true,
+      "replacement": null,
+      "diagnosis": null,
+      "recoveryDuration": null,
+      "status": "Returned",
+      "match": "Supercoppa final vs Inter",
+      "returned": true,
+      "returnDate": null,
+      "returnPeriod": "January 2032"
+    },
+    "milanApproach": {
+      "player": "Scott McTominay",
+      "club": "Milan",
+      "status": "Approach; discussions unresolved, no agreement",
+      "completed": false,
+      "agreement": false,
+      "date": null,
+      "period": "January 2032",
+      "publicFee": null,
+      "latestUpdate": "After Latium match, 14 January 2032"
+    },
+    "januaryFormThroughSampdoria": {
+      "played": 4,
+      "wins": 3,
+      "draws": 1,
+      "losses": 0,
+      "shootoutDefeats": 1,
+      "goalsFor": 13,
+      "goalsAgainst": 3,
+      "cleanSheets": 2,
+      "pioGoals": 4,
+      "pioAssists": 3
+    },
+    "latiumJanScore": "Latium 0–2 Napoli",
+    "leagueTopSixJan14": {
+      "asOf": "2032-01-14",
+      "season": "2031–32",
+      "verified": true,
+      "topSixOnly": true,
+      "rows": [
+        [
+          "SSC Napoli",
+          20,
+          17,
+          1,
+          2,
+          54,
+          14,
+          40,
+          52
+        ],
+        [
+          "Fiorentina",
+          20,
+          14,
+          2,
+          4,
+          39,
+          16,
+          23,
+          44
+        ],
+        [
+          "Juventus",
+          20,
+          12,
+          5,
+          3,
+          36,
+          21,
+          15,
+          41
+        ],
+        [
+          "Torino",
+          20,
+          10,
+          6,
+          4,
+          33,
+          23,
+          10,
+          36
+        ],
+        [
+          "Milano FC",
+          20,
+          10,
+          6,
+          4,
+          31,
+          22,
+          9,
+          36
+        ],
+        [
+          "Bergamo Calcio",
+          20,
+          9,
+          6,
+          5,
+          33,
+          29,
+          4,
+          33
+        ]
+      ],
+      "leadPoints": 8,
+      "source": "Manager-provided Serie A standings screenshot after 20 matches",
+      "latestNapoli": {
+        "date": "2032-01-14",
+        "row": [
+          "SSC Napoli",
+          20,
+          17,
+          1,
+          2,
+          54,
+          14,
+          40,
+          52
+        ],
+        "rivalsAsOf": "2032-01-14"
+      },
+      "mixedDates": false,
+      "allTeamsCurrent": false,
+      "topSixCurrent": true
+    },
+    "responseAfterSupercoppa": {
+      "played": 3,
+      "wins": 3,
+      "points": 9,
+      "goalsFor": 9,
+      "goalsAgainst": 0,
+      "cleanSheets": 3
+    },
+    "januaryFormThroughLatium": {
+      "played": 5,
+      "wins": 4,
+      "draws": 1,
+      "losses": 0,
+      "shootoutDefeats": 1,
+      "goalsFor": 15,
+      "goalsAgainst": 3,
+      "cleanSheets": 3,
+      "pioGoals": 5,
+      "pioAssists": 3,
+      "beierGoals": 6
     },
     "genoaScore": "Napoli 5–0 Genoa",
     "genoaPioRested": true,
@@ -448,21 +657,78 @@
       },
       {
         "date": "2032-01-11",
+        "season": "2031–32",
         "team": "Napoli",
         "opponent": "Sampdoria",
         "venue": "Away",
         "competition": "Serie A",
-        "status": "scheduled",
-        "opponentConfirmed": true
+        "status": "completed",
+        "score": "2–0",
+        "resultText": "Sampdoria 0–2 Napoli",
+        "goalsFor": 2,
+        "goalsAgainst": 0,
+        "halftime": "Sampdoria 0–0 Napoli",
+        "events": [
+          {
+            "minute": "70",
+            "team": "Napoli",
+            "scorer": "Maximilian Beier",
+            "assist": "Pio Esposito",
+            "officialAssist": true
+          },
+          {
+            "minute": "90",
+            "team": "Napoli",
+            "scorer": "Edoardo Rossetti",
+            "assist": "João Neves",
+            "officialAssist": true
+          }
+        ],
+        "cleanSheet": true,
+        "notes": "First goal at 70′ implies HT 0–0; no other match data, lineup, ratings or substitutions established."
       },
       {
         "date": "2032-01-14",
+        "season": "2031–32",
         "team": "Napoli",
         "opponent": "Latium",
+        "displayOpponent": "Lazio",
         "venue": "Away",
         "competition": "Serie A",
-        "status": "scheduled",
-        "opponentConfirmed": true
+        "status": "completed",
+        "score": "2–0",
+        "resultText": "Latium 0–2 Napoli",
+        "goalsFor": 2,
+        "goalsAgainst": 0,
+        "halftime": "Latium 0–2 Napoli",
+        "events": [
+          {
+            "minute": "26",
+            "team": "Napoli",
+            "scorer": "Maximilian Beier",
+            "assist": "Estêvão",
+            "officialAssist": true,
+            "finish": "Header",
+            "precedingAction": "Estêvão cross"
+          },
+          {
+            "minute": null,
+            "period": "First half",
+            "team": "Napoli",
+            "scorer": "Pio Esposito",
+            "assist": null,
+            "officialAssist": false,
+            "finish": "Volley",
+            "precedingAction": {
+              "cross": "Estêvão",
+              "header": "Alphonso Davies",
+              "save": "Keller",
+              "outcome": "Rebound volley"
+            }
+          }
+        ],
+        "cleanSheet": true,
+        "notes": "Second goal exact minute unknown; first half confirmed. No additional match metrics, substitutions or lineups established."
       },
       {
         "date": "2032-01-17",
@@ -957,8 +1223,8 @@
     "keanPortugalAssists": 2,
     "italyFourFriendlyGoals": 12,
     "careerPio": [
-      179,
-      79
+      180,
+      80
     ],
     "historicalPio": [
       34,
@@ -977,9 +1243,9 @@
       "goalDifference": 10,
       "points": 20
     },
-    "nextClub": "Sampdoria",
+    "nextClub": "Palermo",
     "latestEurope": "Liverpool 0–2 Napoli",
-    "latestSerieA": "Napoli 5–0 Genoa",
+    "latestSerieA": "Latium 0–2 Napoli",
     "latestInternational": "Italy 2–1 Portugal",
     "italyPioHatTrick": 10,
     "indonesiaHalfTimeXG": {
@@ -1049,7 +1315,7 @@
     "calafioriSeasonAssist": 1
   },
   "publicationVoice": {
-    "articleCount": 927
+    "articleCount": 938
   },
   "legacyErrors": []
 }
