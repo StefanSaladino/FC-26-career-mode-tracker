@@ -1,25 +1,84 @@
 {
-  "revision": "9303c3d5bb45",
-  "articles": 920,
-  "results": 210,
+  "revision": "d23ae35994d5",
+  "articles": 927,
+  "results": 212,
   "seasons": 5,
   "statsAudit": {
     "seasonPio": [
-      34,
+      35,
       5
     ],
     "bolognaScore": "Bologna 2–1 Napoli",
     "romaSemifinalScore": "Napoli 5–2 Roma",
-    "supercoppaFinalPending": {
-      "date": null,
-      "team": "Napoli",
-      "opponent": "Final opponent TBD",
-      "venue": null,
-      "competition": "Supercoppa Italiana",
-      "stage": "Final",
-      "round": "Final",
-      "status": "pending",
-      "opponentConfirmed": false
+    "supercoppaFinalPending": null,
+    "interFinalScore": "Napoli 1–1 Inter (Inter win 3–1 on penalties)",
+    "interShootout": [
+      {
+        "round": 1,
+        "team": "Napoli",
+        "player": "Pio Esposito",
+        "outcome": "goal"
+      },
+      {
+        "round": 1,
+        "team": "Inter",
+        "player": "Doué",
+        "outcome": "goal"
+      },
+      {
+        "round": 2,
+        "team": "Napoli",
+        "player": "Maximilian Beier",
+        "outcome": "saved"
+      },
+      {
+        "round": 2,
+        "team": "Inter",
+        "player": "Bonny",
+        "outcome": "goal"
+      },
+      {
+        "round": 3,
+        "team": "Napoli",
+        "player": "Nico Paz",
+        "outcome": "saved"
+      },
+      {
+        "round": 3,
+        "team": "Inter",
+        "player": null,
+        "outcome": "goal"
+      },
+      {
+        "round": 4,
+        "team": "Napoli",
+        "player": "João Neves",
+        "outcome": "saved"
+      }
+    ],
+    "warrenInjury": {
+      "player": "Warren Zaïre-Emery",
+      "minute": "24",
+      "forcedOff": true,
+      "replacement": null,
+      "diagnosis": null,
+      "recoveryDuration": null,
+      "status": "Awaiting confirmed assessment",
+      "match": "Supercoppa final vs Inter"
+    },
+    "genoaScore": "Napoli 5–0 Genoa",
+    "genoaPioRested": true,
+    "januaryForm": {
+      "played": 3,
+      "wins": 2,
+      "draws": 1,
+      "losses": 0,
+      "shootoutDefeats": 1,
+      "goalsFor": 11,
+      "goalsAgainst": 3,
+      "cleanSheets": 1,
+      "pioGoals": 4,
+      "pioAssists": 2
     },
     "romaPioMatch": {
       "goals": 3,
@@ -214,13 +273,178 @@
         "notes": "Manager explicitly confirmed semifinal, final still to play, full time 5–2. No ratings, shots, xG, lineup, substitutions, official MOTM, final venue or opponent established."
       },
       {
+        "date": null,
+        "dateLabel": "January 2032 · after 2 January and before 7 January",
+        "season": "2031–32",
+        "team": "Napoli",
+        "opponent": "Inter",
+        "venue": null,
+        "competition": "Supercoppa Italiana",
+        "stage": "Final",
+        "round": "Final",
+        "status": "completed",
+        "score": "1–1",
+        "resultText": "Napoli 1–1 Inter (Inter win 3–1 on penalties)",
+        "goalsFor": 1,
+        "goalsAgainst": 1,
+        "halftime": "Napoli 0–1 Inter",
+        "xGAtHalfTime": {
+          "Napoli": null,
+          "Inter": 0.2
+        },
+        "xGFullTime": {
+          "Napoli": null,
+          "Inter": null
+        },
+        "events": [
+          {
+            "minute": "27",
+            "team": "Inter",
+            "scorer": "Sučić",
+            "assist": null,
+            "officialAssist": null,
+            "finish": "Long-range strike"
+          },
+          {
+            "minute": "52",
+            "team": "Napoli",
+            "scorer": "Pio Esposito",
+            "assist": "Mikey Moore",
+            "officialAssist": true
+          }
+        ],
+        "injury": {
+          "player": "Warren Zaïre-Emery",
+          "minute": "24",
+          "forcedOff": true,
+          "replacement": null,
+          "diagnosis": null,
+          "recoveryDuration": null,
+          "status": "Awaiting confirmed assessment",
+          "match": "Supercoppa final vs Inter"
+        },
+        "winner": "Inter",
+        "decision": "Penalties",
+        "penalties": {
+          "Napoli": 1,
+          "Inter": 3
+        },
+        "shootout": [
+          {
+            "round": 1,
+            "team": "Napoli",
+            "player": "Pio Esposito",
+            "outcome": "goal"
+          },
+          {
+            "round": 1,
+            "team": "Inter",
+            "player": "Doué",
+            "outcome": "goal"
+          },
+          {
+            "round": 2,
+            "team": "Napoli",
+            "player": "Maximilian Beier",
+            "outcome": "saved"
+          },
+          {
+            "round": 2,
+            "team": "Inter",
+            "player": "Bonny",
+            "outcome": "goal"
+          },
+          {
+            "round": 3,
+            "team": "Napoli",
+            "player": "Nico Paz",
+            "outcome": "saved"
+          },
+          {
+            "round": 3,
+            "team": "Inter",
+            "player": null,
+            "outcome": "goal"
+          },
+          {
+            "round": 4,
+            "team": "Napoli",
+            "player": "João Neves",
+            "outcome": "saved"
+          }
+        ],
+        "trophyWon": false,
+        "extraTime": null,
+        "cleanSheet": false,
+        "notes": "Exact date, venue, third Inter taker, replacement for Warren, diagnosis, duration, extra-time format, goalkeeper identity, lineup and full-time xG not confirmed. Shootout 1–3, no further kicks required."
+      },
+      {
         "date": "2032-01-07",
+        "season": "2031–32",
         "team": "Napoli",
         "opponent": "Genoa",
         "venue": "Home",
         "competition": "Serie A",
-        "status": "scheduled",
-        "opponentConfirmed": true
+        "status": "completed",
+        "score": "5–0",
+        "resultText": "Napoli 5–0 Genoa",
+        "goalsFor": 5,
+        "goalsAgainst": 0,
+        "halftime": "Napoli 2–0 Genoa",
+        "events": [
+          {
+            "minute": "12",
+            "team": "Napoli",
+            "scorer": "Mikey Moore",
+            "assist": null,
+            "officialAssist": false,
+            "precedingAction": {
+              "player": "Edoardo Rossetti",
+              "outcome": "initial effort saved",
+              "officialAssist": false
+            }
+          },
+          {
+            "minute": "42",
+            "team": "Napoli",
+            "scorer": "Maximilian Beier",
+            "assist": "Anton Stach",
+            "officialAssist": true
+          },
+          {
+            "minute": "53",
+            "team": "Napoli",
+            "scorer": "Sebastiano Esposito",
+            "assist": "Edoardo Rossetti",
+            "officialAssist": true
+          },
+          {
+            "minute": "70",
+            "team": "Napoli",
+            "scorer": "Maximilian Beier",
+            "assist": "Victor Hermansen",
+            "officialAssist": true
+          },
+          {
+            "minute": "82",
+            "team": "Napoli",
+            "scorer": "Nico Paz",
+            "assist": "Estêvão",
+            "officialAssist": true
+          }
+        ],
+        "substitutions": [
+          {
+            "minute": "70",
+            "playerOff": "Maximilian Beier",
+            "playerOn": null,
+            "afterGoal": true
+          }
+        ],
+        "pioRested": true,
+        "pioMinutes": 0,
+        "cleanSheet": true,
+        "notes": "Pio rested on bench throughout; no unreported substitutions, xG, ratings or official MOTM."
       },
       {
         "date": "2032-01-11",
@@ -733,7 +957,7 @@
     "keanPortugalAssists": 2,
     "italyFourFriendlyGoals": 12,
     "careerPio": [
-      178,
+      179,
       79
     ],
     "historicalPio": [
@@ -753,9 +977,9 @@
       "goalDifference": 10,
       "points": 20
     },
-    "nextClub": "Final opponent TBD",
+    "nextClub": "Sampdoria",
     "latestEurope": "Liverpool 0–2 Napoli",
-    "latestSerieA": "Bologna 2–1 Napoli",
+    "latestSerieA": "Napoli 5–0 Genoa",
     "latestInternational": "Italy 2–1 Portugal",
     "italyPioHatTrick": 10,
     "indonesiaHalfTimeXG": {
@@ -774,7 +998,7 @@
       "Napoli": 8,
       "Milan": 1
     },
-    "mooreCompetitiveGoals": 4,
+    "mooreCompetitiveGoals": 5,
     "monzaPioGoals": 4,
     "monzaPioAssists": 2,
     "monzaPenaltySavedBy": "Pizzignacco",
@@ -825,7 +1049,7 @@
     "calafioriSeasonAssist": 1
   },
   "publicationVoice": {
-    "articleCount": 920
+    "articleCount": 927
   },
   "legacyErrors": []
 }
