@@ -1,11 +1,11 @@
 {
-  "revision": "e44811750de8",
-  "articles": 938,
-  "results": 214,
+  "revision": "d67dcbf2e8c3",
+  "articles": 950,
+  "results": 219,
   "seasons": 5,
   "statsAudit": {
     "seasonPio": [
-      36,
+      41,
       6
     ],
     "bolognaScore": "Bologna 2–1 Napoli",
@@ -139,13 +139,13 @@
     "milanApproach": {
       "player": "Scott McTominay",
       "club": "Milan",
-      "status": "Approach; discussions unresolved, no agreement",
+      "status": "Negotiations ended without agreement",
       "completed": false,
       "agreement": false,
       "date": null,
       "period": "January 2032",
       "publicFee": null,
-      "latestUpdate": "After Latium match, 14 January 2032"
+      "latestUpdate": "After Dortmund, before Como"
     },
     "januaryFormThroughSampdoria": {
       "played": 4,
@@ -732,48 +732,208 @@
       },
       {
         "date": "2032-01-17",
+        "season": "2031–32",
         "team": "Napoli",
         "opponent": "Palermo",
         "venue": "Home",
         "competition": "Serie A",
-        "status": "scheduled",
-        "opponentConfirmed": true
+        "status": "completed",
+        "opponentConfirmed": true,
+        "score": "2–1",
+        "resultText": "Napoli 2–1 Palermo",
+        "goalsFor": 2,
+        "goalsAgainst": 1,
+        "halftime": "Napoli 1–0 Palermo",
+        "events": [
+          {
+            "minute": "40",
+            "team": "Napoli",
+            "scorer": "Mikey Moore",
+            "assist": null,
+            "officialAssist": null,
+            "finish": "Scramble in box"
+          },
+          {
+            "minute": "75",
+            "team": "Napoli",
+            "scorer": "Pio Esposito",
+            "assist": "Scott McTominay",
+            "officialAssist": true,
+            "precedingAction": "Estêvão run and pass to McTominay"
+          },
+          {
+            "minute": "85",
+            "team": "Palermo",
+            "scorer": "Dele-Bashiru",
+            "assist": null,
+            "officialAssist": null
+          }
+        ],
+        "cleanSheet": false,
+        "rotation": true
       },
       {
         "date": "2032-01-20",
+        "season": "2031–32",
         "team": "Napoli",
         "opponent": "Borussia Dortmund",
         "venue": "Home",
         "competition": "Champions League",
-        "status": "scheduled",
-        "opponentConfirmed": true
+        "status": "completed",
+        "opponentConfirmed": true,
+        "score": "1–0",
+        "resultText": "Napoli 1–0 Borussia Dortmund",
+        "goalsFor": 1,
+        "goalsAgainst": 0,
+        "halftime": "Napoli 1–0 Borussia Dortmund",
+        "events": [
+          {
+            "minute": "23",
+            "team": "Napoli",
+            "scorer": "Maximilian Beier",
+            "assist": "Nico Paz",
+            "officialAssist": true,
+            "finish": "Header",
+            "precedingAction": "Nico Paz cross"
+          }
+        ],
+        "cleanSheet": true,
+        "stage": "League phase",
+        "matchday": 7,
+        "xGFullTime": {
+          "Napoli": 2.6,
+          "Borussia Dortmund": 2.3
+        },
+        "goalkeeperSaves": {
+          "Epolo": 3,
+          "Kobel": 4
+        },
+        "officialMOTM": "Epolo"
       },
       {
         "date": "2032-01-25",
+        "season": "2031–32",
         "team": "Napoli",
-        "opponent": "Como (provisional)",
+        "opponent": "Como",
         "venue": "Away",
         "competition": "Serie A",
-        "status": "scheduled",
-        "opponentConfirmed": false
+        "status": "completed",
+        "opponentConfirmed": true,
+        "score": "2–1",
+        "resultText": "Como 1–2 Napoli",
+        "goalsFor": 2,
+        "goalsAgainst": 1,
+        "halftime": "Como 1–1 Napoli",
+        "events": [
+          {
+            "minute": "15",
+            "team": "Como",
+            "scorer": "Baird",
+            "assist": null,
+            "officialAssist": null,
+            "finish": "Rebound"
+          },
+          {
+            "minute": "43",
+            "team": "Napoli",
+            "scorer": "Pio Esposito",
+            "assist": "Edoardo Rossetti",
+            "officialAssist": true
+          },
+          {
+            "minute": "65",
+            "team": "Napoli",
+            "scorer": "Pio Esposito",
+            "assist": "Edoardo Rossetti",
+            "officialAssist": true,
+            "finish": "Header",
+            "precedingAction": "Rossetti cross"
+          }
+        ],
+        "cleanSheet": false
       },
       {
         "date": "2032-01-28",
+        "season": "2031–32",
         "team": "Napoli",
-        "opponent": "Opponent to be confirmed",
+        "opponent": "Athens",
         "venue": "Away",
         "competition": "Champions League",
-        "status": "scheduled",
-        "opponentConfirmed": false
+        "status": "completed",
+        "opponentConfirmed": true,
+        "score": "2–1",
+        "resultText": "Athens 1–2 Napoli",
+        "goalsFor": 2,
+        "goalsAgainst": 1,
+        "halftime": "Athens 0–2 Napoli",
+        "events": [
+          {
+            "minute": "12",
+            "team": "Napoli",
+            "scorer": "Mikey Moore",
+            "assist": "Maximilian Beier",
+            "officialAssist": true
+          },
+          {
+            "minute": "34",
+            "team": "Napoli",
+            "scorer": "Edoardo Rossetti",
+            "assist": "Scott McTominay",
+            "officialAssist": true
+          },
+          {
+            "minute": "59",
+            "team": "Athens",
+            "scorer": "Zine",
+            "assist": null,
+            "officialAssist": null
+          }
+        ],
+        "cleanSheet": false,
+        "stage": "League phase",
+        "matchday": 8,
+        "rotation": true,
+        "topEightSecured": true,
+        "directRoundOf16": true
       },
       {
         "date": "2032-01-31",
+        "season": "2031–32",
         "team": "Napoli",
         "opponent": "Bergamo",
         "venue": "Home",
         "competition": "Serie A",
-        "status": "scheduled",
-        "opponentConfirmed": true
+        "status": "completed",
+        "opponentConfirmed": true,
+        "score": "2–1",
+        "resultText": "Napoli 2–1 Bergamo",
+        "goalsFor": 2,
+        "goalsAgainst": 1,
+        "halftime": "Napoli 2–0 Bergamo",
+        "events": [
+          {
+            "minute": "13",
+            "team": "Napoli",
+            "scorer": "Pio Esposito",
+            "assist": "Michael Kayode",
+            "officialAssist": true
+          },
+          {
+            "minute": "40",
+            "team": "Napoli",
+            "scorer": "Pio Esposito",
+            "assist": "Maximilian Beier",
+            "officialAssist": true
+          },
+          {
+            "minute": "60",
+            "team": "Bergamo",
+            "scorer": "López",
+            "assist": null,
+            "officialAssist": null
+          }
+        ],
+        "cleanSheet": false
       }
     ],
     "parmaScore": "Parma 1–3 Napoli",
@@ -1223,7 +1383,7 @@
     "keanPortugalAssists": 2,
     "italyFourFriendlyGoals": 12,
     "careerPio": [
-      180,
+      185,
       80
     ],
     "historicalPio": [
@@ -1243,9 +1403,9 @@
       "goalDifference": 10,
       "points": 20
     },
-    "nextClub": "Palermo",
-    "latestEurope": "Liverpool 0–2 Napoli",
-    "latestSerieA": "Latium 0–2 Napoli",
+    "nextClub": "Pisa",
+    "latestEurope": "Athens 1–2 Napoli",
+    "latestSerieA": "Napoli 2–1 Bergamo",
     "latestInternational": "Italy 2–1 Portugal",
     "italyPioHatTrick": 10,
     "indonesiaHalfTimeXG": {
@@ -1264,7 +1424,7 @@
       "Napoli": 8,
       "Milan": 1
     },
-    "mooreCompetitiveGoals": 5,
+    "mooreCompetitiveGoals": 7,
     "monzaPioGoals": 4,
     "monzaPioAssists": 2,
     "monzaPenaltySavedBy": "Pizzignacco",
@@ -1315,7 +1475,7 @@
     "calafioriSeasonAssist": 1
   },
   "publicationVoice": {
-    "articleCount": 938
+    "articleCount": 950
   },
   "legacyErrors": []
 }
