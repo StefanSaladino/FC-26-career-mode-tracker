@@ -209,48 +209,44 @@
     }
   ],
   "latest_confirmed_match": {
-    "date": "2032-01-14",
+    "date": "2032-01-31",
     "season": "2031–32",
     "team": "Napoli",
-    "opponent": "Latium",
-    "displayOpponent": "Lazio",
-    "venue": "Away",
+    "opponent": "Bergamo",
+    "venue": "Home",
     "competition": "Serie A",
     "status": "completed",
-    "score": "2–0",
-    "resultText": "Latium 0–2 Napoli",
+    "opponentConfirmed": true,
+    "score": "2–1",
+    "resultText": "Napoli 2–1 Bergamo",
     "goalsFor": 2,
-    "goalsAgainst": 0,
-    "halftime": "Latium 0–2 Napoli",
+    "goalsAgainst": 1,
+    "halftime": "Napoli 2–0 Bergamo",
     "events": [
       {
-        "minute": "26",
-        "team": "Napoli",
-        "scorer": "Maximilian Beier",
-        "assist": "Estêvão",
-        "officialAssist": true,
-        "finish": "Header",
-        "precedingAction": "Estêvão cross"
-      },
-      {
-        "minute": null,
-        "period": "First half",
+        "minute": "13",
         "team": "Napoli",
         "scorer": "Pio Esposito",
+        "assist": "Michael Kayode",
+        "officialAssist": true
+      },
+      {
+        "minute": "40",
+        "team": "Napoli",
+        "scorer": "Pio Esposito",
+        "assist": "Maximilian Beier",
+        "officialAssist": true
+      },
+      {
+        "minute": "60",
+        "team": "Bergamo",
+        "scorer": "López",
         "assist": null,
-        "officialAssist": false,
-        "finish": "Volley",
-        "precedingAction": {
-          "cross": "Estêvão",
-          "header": "Alphonso Davies",
-          "save": "Keller",
-          "outcome": "Rebound volley"
-        }
+        "officialAssist": null
       }
     ],
-    "cleanSheet": true,
-    "notes": "Second goal exact minute unknown; first half confirmed. No additional match metrics, substitutions or lineups established.",
-    "result": "Latium 0–2 Napoli"
+    "cleanSheet": false,
+    "result": "Napoli 2–1 Bergamo"
   },
   "manager_press": {
     "status": "optional",
@@ -266,6 +262,37 @@
     "may_end": true
   },
   "latest_newsroom_package": {
+    "phase": "17–31 January 2032 · five matches and January close",
+    "status": "Authorised source package; compiled publication separate",
+    "stories": [
+      "napoli-bergamo-two-one-pio-brace-jan31-2032",
+      "bellandi-january-eight-wins-2032",
+      "napoli-january-review-february-calendar-2032",
+      "rossetti-january-breakthrough-2032",
+      "athens-napoli-two-one-direct-qualification-jan28-2032",
+      "como-napoli-pio-rossetti-comeback-jan25-2032",
+      "calafiori-broken-toe-january2032",
+      "milan-mctominay-talks-end-january2032",
+      "napoli-dortmund-one-nil-beier-epolo-jan20-2032",
+      "epolo-dortmund-player-of-match-jan20-2032",
+      "napoli-palermo-two-one-moore-pio-jan17-2032",
+      "napoli-three-back-dortmund-tactical-analysis-jan20-2032"
+    ],
+    "sources": [
+      "stories-january-close-2032.js",
+      "site-visible-january-close-2032.js"
+    ],
+    "counts": {
+      "articles": 12,
+      "paragraphs": 80,
+      "topLevel": 79,
+      "threadedReplies": 14,
+      "totalComments": 93
+    },
+    "standards": "No private negotiations or staff conversations, no invented manager quotes, unknown rival table retained as historical. February calendar transcribed from supplied schedule.",
+    "imagery": "Previously approved archival illustrations"
+  },
+  "previous_newsroom_package": {
     "phase": "14 January 2032 · Latium victory, verified top six, Estêvão, Milan talks",
     "status": "Authorised source package; build/deployment separate",
     "stories": [
@@ -289,33 +316,6 @@
     "imagery": "Previously approved archival illustrations",
     "priorSourcePending": "3eaa43f6c1edec69599c8fe8c2788a85d3f1ba4b",
     "repair": "Historical September academy prospect validation separated from current 12-player roster"
-  },
-  "previous_newsroom_package": {
-    "phase": "January 2032 · Manager of the Year, Sampdoria, academy promotions/loans, Warren return, Milan interest",
-    "status": "Source committed, compilation not yet verified; historical academy assertion repaired",
-    "stories": [
-      "saladino-manager-of-year-announced-jan2032",
-      "bellandi-manager-award-legacy-jan2032",
-      "sampdoria-napoli-two-nil-beier-rossetti-jan11-2032",
-      "rossetti-first-season-goal-sampdoria-jan11-2032",
-      "castiello-balde-promoted-loaned-jan2032",
-      "milan-mctominay-approach-jan2032",
-      "zaire-emery-return-jan2032"
-    ],
-    "sources": [
-      "stories-award-sampdoria-january2032.js",
-      "site-visible-award-sampdoria-january2032.js"
-    ],
-    "counts": {
-      "articles": 7,
-      "paragraphs": 54,
-      "topLevel": 62,
-      "threadedReplies": 3,
-      "totalComments": 65
-    },
-    "standards": "No invented official award year/body, no private quotes/fees, no completed transfer, old academy ratings historical",
-    "imagery": "Previously approved archival illustrations",
-    "sourceCommit": "3eaa43f6c1edec69599c8fe8c2788a85d3f1ba4b"
   },
   "release_history": [
     {
@@ -607,58 +607,66 @@
     "match_facts_unchanged": true
   },
   "compiled_publication": {
-    "status": "Compiled and deployed successfully",
-    "workflow": "build-static-snapshot.yml",
-    "source": "legacy-index.html",
-    "generated": [
-      "index.html",
-      "snapshot-data.js",
-      "news-archive.json",
-      "snapshot-build-report.json"
-    ],
-    "runtime": [
-      "snapshot-runtime.js",
-      "comments-engine-v2.js",
-      "language-controller.js",
-      "image-fixes.js"
-    ],
-    "purpose": "Historical scripts run once in CI to compile final edition; page does not execute history; archive lazy loaded",
-    "football_canon_unchanged": false,
-    "current_published_commit": "5fe4442730a909e2291bafa5075a0751c12de123",
-    "validation": {
-      "articles": 708,
-      "results": 145,
-      "seasons": 4,
-      "public_js_files": 5,
-      "historical_scripts_loaded": 0,
-      "first_paint_current_story": true,
-      "archive_reader_test_passed": true,
-      "github_pages_deployment": "success"
-    },
-    "most_recent_published_fixture": "Napoli 4–1 Lecce · Serie A 12 January 2031; Beier 20G20A, Pio 28 goals",
-    "last_verified_artifact_count": {
-      "articles": 708,
-      "results": 145,
-      "seasons": 4
-    },
-    "last_compiled_revision": "5c19e40d17c7",
-    "last_pages_deployment_run": "https://github.com/StefanSaladino/FC-26-career-mode-tracker/actions/runs/42705579248",
-    "pendingSourceRevision": null,
-    "pendingLead": null,
-    "most_recent_source_fixture": "Napoli 4–1 Lecce · 48 points /19 league games",
-    "pendingCorrection": null,
-    "last_browser_build_run": "https://github.com/StefanSaladino/FC-26-career-mode-tracker/actions/runs/42705492183",
-    "latestRelease": "Napoli 2–2 Inter and Milan Coppa Italia semifinal next (before 5 Mar 2031)",
-    "compiledCommit": "95adfa913863b9a29f6ffb85465f0d05f628512c",
-    "articles": 742,
-    "results": 156,
-    "buildRun": "43092587471",
-    "pagesRun": "43092716973",
-    "success": true
+    "revision": "e44811750de8",
+    "articles": 938,
+    "results": 214,
+    "status": "Previous compiled edition confirmed; new source pending build"
   },
   "latest_calendar_update": {
-    "period": "January 2032",
+    "period": "February 2032",
     "confirmed": [
+      {
+        "date": "2032-02-04",
+        "team": "Napoli",
+        "season": "2031–32",
+        "opponent": "Pisa",
+        "competition": "Coppa Italia",
+        "venue": "Home",
+        "status": "scheduled",
+        "opponentConfirmed": true
+      },
+      {
+        "date": "2032-02-08",
+        "team": "Napoli",
+        "season": "2031–32",
+        "opponent": "Latium",
+        "competition": "Serie A",
+        "venue": "Home",
+        "status": "scheduled",
+        "opponentConfirmed": true
+      },
+      {
+        "date": "2032-02-15",
+        "team": "Napoli",
+        "season": "2031–32",
+        "opponent": "Bologna",
+        "competition": "Serie A",
+        "venue": "Home",
+        "status": "scheduled",
+        "opponentConfirmed": true
+      },
+      {
+        "date": "2032-02-22",
+        "team": "Napoli",
+        "season": "2031–32",
+        "opponent": "Udinese",
+        "competition": "Serie A",
+        "venue": "Away",
+        "status": "scheduled",
+        "opponentConfirmed": true
+      },
+      {
+        "date": "2032-02-28",
+        "team": "Napoli",
+        "season": "2031–32",
+        "opponent": "Sassuolo",
+        "competition": "Serie A",
+        "venue": "Home",
+        "status": "scheduled",
+        "opponentConfirmed": true
+      }
+    ],
+    "januaryCompleted": [
       {
         "date": "2032-01-02",
         "season": "2031–32",
@@ -995,54 +1003,213 @@
       },
       {
         "date": "2032-01-17",
+        "season": "2031–32",
         "team": "Napoli",
         "opponent": "Palermo",
         "venue": "Home",
         "competition": "Serie A",
-        "status": "scheduled",
-        "opponentConfirmed": true
+        "status": "completed",
+        "opponentConfirmed": true,
+        "score": "2–1",
+        "resultText": "Napoli 2–1 Palermo",
+        "goalsFor": 2,
+        "goalsAgainst": 1,
+        "halftime": "Napoli 1–0 Palermo",
+        "events": [
+          {
+            "minute": "40",
+            "team": "Napoli",
+            "scorer": "Mikey Moore",
+            "assist": null,
+            "officialAssist": null,
+            "finish": "Scramble in box"
+          },
+          {
+            "minute": "75",
+            "team": "Napoli",
+            "scorer": "Pio Esposito",
+            "assist": "Scott McTominay",
+            "officialAssist": true,
+            "precedingAction": "Estêvão run and pass to McTominay"
+          },
+          {
+            "minute": "85",
+            "team": "Palermo",
+            "scorer": "Dele-Bashiru",
+            "assist": null,
+            "officialAssist": null
+          }
+        ],
+        "cleanSheet": false,
+        "rotation": true
       },
       {
         "date": "2032-01-20",
+        "season": "2031–32",
         "team": "Napoli",
         "opponent": "Borussia Dortmund",
         "venue": "Home",
         "competition": "Champions League",
-        "status": "scheduled",
-        "opponentConfirmed": true
+        "status": "completed",
+        "opponentConfirmed": true,
+        "score": "1–0",
+        "resultText": "Napoli 1–0 Borussia Dortmund",
+        "goalsFor": 1,
+        "goalsAgainst": 0,
+        "halftime": "Napoli 1–0 Borussia Dortmund",
+        "events": [
+          {
+            "minute": "23",
+            "team": "Napoli",
+            "scorer": "Maximilian Beier",
+            "assist": "Nico Paz",
+            "officialAssist": true,
+            "finish": "Header",
+            "precedingAction": "Nico Paz cross"
+          }
+        ],
+        "cleanSheet": true,
+        "stage": "League phase",
+        "matchday": 7,
+        "xGFullTime": {
+          "Napoli": 2.6,
+          "Borussia Dortmund": 2.3
+        },
+        "goalkeeperSaves": {
+          "Epolo": 3,
+          "Kobel": 4
+        },
+        "officialMOTM": "Epolo"
       },
       {
         "date": "2032-01-25",
+        "season": "2031–32",
         "team": "Napoli",
-        "opponent": "Como (provisional)",
+        "opponent": "Como",
         "venue": "Away",
         "competition": "Serie A",
-        "status": "scheduled",
-        "opponentConfirmed": false
+        "status": "completed",
+        "opponentConfirmed": true,
+        "score": "2–1",
+        "resultText": "Como 1–2 Napoli",
+        "goalsFor": 2,
+        "goalsAgainst": 1,
+        "halftime": "Como 1–1 Napoli",
+        "events": [
+          {
+            "minute": "15",
+            "team": "Como",
+            "scorer": "Baird",
+            "assist": null,
+            "officialAssist": null,
+            "finish": "Rebound"
+          },
+          {
+            "minute": "43",
+            "team": "Napoli",
+            "scorer": "Pio Esposito",
+            "assist": "Edoardo Rossetti",
+            "officialAssist": true
+          },
+          {
+            "minute": "65",
+            "team": "Napoli",
+            "scorer": "Pio Esposito",
+            "assist": "Edoardo Rossetti",
+            "officialAssist": true,
+            "finish": "Header",
+            "precedingAction": "Rossetti cross"
+          }
+        ],
+        "cleanSheet": false
       },
       {
         "date": "2032-01-28",
+        "season": "2031–32",
         "team": "Napoli",
-        "opponent": "Opponent to be confirmed",
+        "opponent": "Athens",
         "venue": "Away",
         "competition": "Champions League",
-        "status": "scheduled",
-        "opponentConfirmed": false
+        "status": "completed",
+        "opponentConfirmed": true,
+        "score": "2–1",
+        "resultText": "Athens 1–2 Napoli",
+        "goalsFor": 2,
+        "goalsAgainst": 1,
+        "halftime": "Athens 0–2 Napoli",
+        "events": [
+          {
+            "minute": "12",
+            "team": "Napoli",
+            "scorer": "Mikey Moore",
+            "assist": "Maximilian Beier",
+            "officialAssist": true
+          },
+          {
+            "minute": "34",
+            "team": "Napoli",
+            "scorer": "Edoardo Rossetti",
+            "assist": "Scott McTominay",
+            "officialAssist": true
+          },
+          {
+            "minute": "59",
+            "team": "Athens",
+            "scorer": "Zine",
+            "assist": null,
+            "officialAssist": null
+          }
+        ],
+        "cleanSheet": false,
+        "stage": "League phase",
+        "matchday": 8,
+        "rotation": true,
+        "topEightSecured": true,
+        "directRoundOf16": true
       },
       {
         "date": "2032-01-31",
+        "season": "2031–32",
         "team": "Napoli",
         "opponent": "Bergamo",
         "venue": "Home",
         "competition": "Serie A",
-        "status": "scheduled",
-        "opponentConfirmed": true
+        "status": "completed",
+        "opponentConfirmed": true,
+        "score": "2–1",
+        "resultText": "Napoli 2–1 Bergamo",
+        "goalsFor": 2,
+        "goalsAgainst": 1,
+        "halftime": "Napoli 2–0 Bergamo",
+        "events": [
+          {
+            "minute": "13",
+            "team": "Napoli",
+            "scorer": "Pio Esposito",
+            "assist": "Michael Kayode",
+            "officialAssist": true
+          },
+          {
+            "minute": "40",
+            "team": "Napoli",
+            "scorer": "Pio Esposito",
+            "assist": "Maximilian Beier",
+            "officialAssist": true
+          },
+          {
+            "minute": "60",
+            "team": "Bergamo",
+            "scorer": "López",
+            "assist": null,
+            "officialAssist": null
+          }
+        ],
+        "cleanSheet": false
       }
     ],
-    "pendingSupercoppaFinal": null,
-    "nextClub": "Palermo home 17 January",
-    "nextSerieA": "Palermo home 17 January",
-    "nextEurope": "Dortmund home 20 January",
+    "nextClub": "Pisa home 4 February",
+    "nextSerieA": "Latium home 8 February",
+    "nextEurope": null,
     "nextInternational": null
   },
   "latest_canon_only_checkpoint": {
@@ -2757,31 +2924,48 @@
       "potential": 88,
       "contractYears": 3,
       "role": "Prospect"
+    },
+    "ratingsAsOf": "2032-01-20",
+    "ratingUpdates": {
+      "Pio Esposito": 93,
+      "Maximilian Beier": 93,
+      "Warren Zaïre-Emery": 91,
+      "Ruud Nijstad": 79,
+      "Rafa Marín": 82,
+      "Anton Stach": 82
+    },
+    "injury": {
+      "player": "Riccardo Calafiori",
+      "diagnosis": "Broken toe",
+      "recoveryDuration": "3 months",
+      "status": "Unavailable",
+      "date": null,
+      "period": "January 2032",
+      "returnDate": null
     }
   },
   "latest_league_2031_32": {
     "season": "2031–32",
-    "played": 20,
-    "won": 17,
+    "played": 23,
+    "won": 20,
     "drawn": 1,
     "lost": 2,
-    "goalsFor": 54,
-    "goalsAgainst": 14,
-    "goalDifference": 40,
-    "points": 52,
+    "goalsFor": 60,
+    "goalsAgainst": 17,
+    "goalDifference": 43,
+    "points": 61,
     "position": 1,
-    "asOf": "2032-01-14",
-    "lastOpponent": "Latium",
-    "runnerUp": "Fiorentina",
-    "runnerUpPoints": 44,
-    "leadPoints": 8,
+    "asOf": "2032-01-31",
+    "lastOpponent": "Bergamo",
+    "runnerUp": null,
+    "runnerUpPoints": null,
+    "leadPoints": null,
     "rivalsAsOf": "2032-01-14",
-    "rivalResultsConfirmed": true,
+    "rivalResultsConfirmed": false,
     "competition": "Serie A",
-    "latestResult": "Latium 0–2 Napoli",
-    "previousResult": "Sampdoria 0–2 Napoli",
-    "nextOpponent": "Palermo",
-    "nextDate": "2032-01-17",
+    "latestResult": "Napoli 2–1 Bergamo",
+    "nextOpponent": "Latium",
+    "nextDate": "2032-02-08",
     "lastVerifiedTopSix": [
       [
         "SSC Napoli",
@@ -2973,30 +3157,32 @@
     }
   },
   "latest_europe_2031_32": {
-    "stage": "League phase",
-    "played": 6,
-    "won": 5,
+    "stage": "League phase complete",
+    "played": 8,
+    "won": 7,
     "drawn": 0,
     "lost": 1,
-    "goalsFor": 14,
-    "goalsAgainst": 3,
-    "goalDifference": 11,
-    "points": 15,
+    "goalsFor": 17,
+    "goalsAgainst": 4,
+    "goalDifference": 13,
+    "points": 21,
     "position": null,
-    "asOf": "2031-12-09",
-    "lastOpponent": "Liverpool",
+    "asOf": "2032-01-28",
+    "lastOpponent": "Athens",
+    "topEightSecured": true,
+    "directRoundOf16": true,
+    "cleanSheets": 5,
     "competition": "Champions League",
-    "latestResult": "Liverpool 0–2 Napoli",
-    "previousResult": "Sporting CP 0–2 Napoli",
-    "nextOpponent": "Borussia Dortmund",
-    "nextDate": "2032-01-20"
+    "latestResult": "Athens 1–2 Napoli",
+    "nextOpponent": null,
+    "nextDate": null
   },
   "latest_club_contributions_2031_32": {
-    "asOf": "2032-01-14",
+    "asOf": "2032-01-31",
     "scope": "Competitive Napoli club only, no Italy or shootouts",
     "clubSeason": {
       "Pio Esposito": [
-        36,
+        41,
         6
       ],
       "Sebastiano Esposito": [
@@ -3004,7 +3190,7 @@
         3
       ],
       "Mikey Moore": [
-        5,
+        7,
         7
       ],
       "Estêvão": [
@@ -3021,11 +3207,11 @@
       ],
       "Nico Paz": [
         3,
-        5
+        6
       ],
       "Maximilian Beier": [
-        12,
-        11
+        13,
+        13
       ],
       "Anton Stach": [
         0,
@@ -3033,15 +3219,15 @@
       ],
       "Scott McTominay": [
         2,
-        3
+        5
       ],
       "Alessandro Bastoni": [
         1,
         0
       ],
       "Edoardo Rossetti": [
-        1,
-        6
+        2,
+        8
       ],
       "Alphonso Davies": [
         2,
@@ -3054,12 +3240,16 @@
       "Victor Hermansen": [
         0,
         1
+      ],
+      "Michael Kayode": [
+        0,
+        1
       ]
     },
     "totals": [
       [
         "Pio Esposito",
-        36,
+        41,
         6
       ],
       [
@@ -3069,7 +3259,7 @@
       ],
       [
         "Mikey Moore",
-        5,
+        7,
         7
       ],
       [
@@ -3090,12 +3280,12 @@
       [
         "Nico Paz",
         3,
-        5
+        6
       ],
       [
         "Maximilian Beier",
-        12,
-        11
+        13,
+        13
       ],
       [
         "Anton Stach",
@@ -3105,7 +3295,7 @@
       [
         "Scott McTominay",
         2,
-        3
+        5
       ],
       [
         "Alessandro Bastoni",
@@ -3114,8 +3304,8 @@
       ],
       [
         "Edoardo Rossetti",
-        1,
-        6
+        2,
+        8
       ],
       [
         "Alphonso Davies",
@@ -3131,23 +3321,28 @@
         "Victor Hermansen",
         0,
         1
+      ],
+      [
+        "Michael Kayode",
+        0,
+        1
       ]
     ],
     "careerConfirmed": {
       "Pio Esposito": [
-        180,
+        185,
         80
       ],
       "Maximilian Beier": [
-        145,
-        101
+        146,
+        103
       ],
       "Nico Paz": [
         23,
-        30
+        31
       ],
       "Mikey Moore": [
-        22,
+        24,
         35
       ],
       "Giacomo Raspadori": [
@@ -3160,7 +3355,7 @@
       ],
       "Scott McTominay": [
         14,
-        29
+        31
       ],
       "Alphonso Davies": [
         13,
@@ -3211,8 +3406,8 @@
         0
       ],
       "Edoardo Rossetti": [
-        3,
-        6
+        4,
+        8
       ],
       "Alessandro Buongiorno": [
         1,
@@ -3228,7 +3423,7 @@
       ],
       "Michael Kayode": [
         0,
-        1
+        2
       ],
       "Billy Gilmour": [
         0,
@@ -3286,8 +3481,7 @@
         0,
         1
       ]
-    },
-    "notes": "Latium 26′ assist only, first-half rebound unassisted."
+    }
   },
   "latest_academy_2031_32": {
     "snapshotPeriod": "January 2032 status update from September census",
@@ -4278,6 +4472,37 @@
       "imagery": "Previously approved archival illustrations",
       "priorSourcePending": "3eaa43f6c1edec69599c8fe8c2788a85d3f1ba4b",
       "repair": "Historical September academy prospect validation separated from current 12-player roster"
+    },
+    {
+      "phase": "17–31 January 2032 · five matches and January close",
+      "status": "Authorised source package; compiled publication separate",
+      "stories": [
+        "napoli-bergamo-two-one-pio-brace-jan31-2032",
+        "bellandi-january-eight-wins-2032",
+        "napoli-january-review-february-calendar-2032",
+        "rossetti-january-breakthrough-2032",
+        "athens-napoli-two-one-direct-qualification-jan28-2032",
+        "como-napoli-pio-rossetti-comeback-jan25-2032",
+        "calafiori-broken-toe-january2032",
+        "milan-mctominay-talks-end-january2032",
+        "napoli-dortmund-one-nil-beier-epolo-jan20-2032",
+        "epolo-dortmund-player-of-match-jan20-2032",
+        "napoli-palermo-two-one-moore-pio-jan17-2032",
+        "napoli-three-back-dortmund-tactical-analysis-jan20-2032"
+      ],
+      "sources": [
+        "stories-january-close-2032.js",
+        "site-visible-january-close-2032.js"
+      ],
+      "counts": {
+        "articles": 12,
+        "paragraphs": 80,
+        "topLevel": 79,
+        "threadedReplies": 14,
+        "totalComments": 93
+      },
+      "standards": "No private negotiations or staff conversations, no invented manager quotes, unknown rival table retained as historical. February calendar transcribed from supplied schedule.",
+      "imagery": "Previously approved archival illustrations"
     }
   ],
   "lecce_nov9_2031": {
@@ -5348,7 +5573,9 @@
       "pio-three-goals-two-assists-roma-jan2-2032",
       "beier-paz-genoa-response-jan7-2032",
       "rossetti-hermansen-stach-seba-genoa-jan7-2032",
-      "rossetti-first-season-goal-sampdoria-jan11-2032"
+      "rossetti-first-season-goal-sampdoria-jan11-2032",
+      "rossetti-january-breakthrough-2032",
+      "napoli-dortmund-one-nil-beier-epolo-jan20-2032"
     ],
     "note": "Character-led performance feature; no fabricated quotes."
   },
@@ -5690,13 +5917,13 @@
   "milan_mctominay_interest_jan2032": {
     "player": "Scott McTominay",
     "club": "Milan",
-    "status": "Approach; discussions unresolved, no agreement",
+    "status": "Negotiations ended without agreement",
     "completed": false,
     "agreement": false,
     "date": null,
     "period": "January 2032",
     "publicFee": null,
-    "latestUpdate": "After Latium match 14 January 2032"
+    "latestUpdate": "After Dortmund, before Como"
   },
   "latium_jan14_2032": {
     "date": "2032-01-14",
@@ -5854,5 +6081,288 @@
     "mixedDates": false,
     "allTeamsCurrent": false,
     "topSixCurrent": true
+  },
+  "calafiori_injury_jan2032": {
+    "player": "Riccardo Calafiori",
+    "diagnosis": "Broken toe",
+    "recoveryDuration": "3 months",
+    "status": "Unavailable",
+    "date": null,
+    "period": "January 2032",
+    "returnDate": null
+  },
+  "january_close_2032": {
+    "matches": [
+      {
+        "date": "2032-01-17",
+        "season": "2031–32",
+        "team": "Napoli",
+        "opponent": "Palermo",
+        "venue": "Home",
+        "competition": "Serie A",
+        "status": "completed",
+        "opponentConfirmed": true,
+        "score": "2–1",
+        "resultText": "Napoli 2–1 Palermo",
+        "goalsFor": 2,
+        "goalsAgainst": 1,
+        "halftime": "Napoli 1–0 Palermo",
+        "events": [
+          {
+            "minute": "40",
+            "team": "Napoli",
+            "scorer": "Mikey Moore",
+            "assist": null,
+            "officialAssist": null,
+            "finish": "Scramble in box"
+          },
+          {
+            "minute": "75",
+            "team": "Napoli",
+            "scorer": "Pio Esposito",
+            "assist": "Scott McTominay",
+            "officialAssist": true,
+            "precedingAction": "Estêvão run and pass to McTominay"
+          },
+          {
+            "minute": "85",
+            "team": "Palermo",
+            "scorer": "Dele-Bashiru",
+            "assist": null,
+            "officialAssist": null
+          }
+        ],
+        "cleanSheet": false,
+        "rotation": true
+      },
+      {
+        "date": "2032-01-20",
+        "season": "2031–32",
+        "team": "Napoli",
+        "opponent": "Borussia Dortmund",
+        "venue": "Home",
+        "competition": "Champions League",
+        "status": "completed",
+        "opponentConfirmed": true,
+        "score": "1–0",
+        "resultText": "Napoli 1–0 Borussia Dortmund",
+        "goalsFor": 1,
+        "goalsAgainst": 0,
+        "halftime": "Napoli 1–0 Borussia Dortmund",
+        "events": [
+          {
+            "minute": "23",
+            "team": "Napoli",
+            "scorer": "Maximilian Beier",
+            "assist": "Nico Paz",
+            "officialAssist": true,
+            "finish": "Header",
+            "precedingAction": "Nico Paz cross"
+          }
+        ],
+        "cleanSheet": true,
+        "stage": "League phase",
+        "matchday": 7,
+        "xGFullTime": {
+          "Napoli": 2.6,
+          "Borussia Dortmund": 2.3
+        },
+        "goalkeeperSaves": {
+          "Epolo": 3,
+          "Kobel": 4
+        },
+        "officialMOTM": "Epolo"
+      },
+      {
+        "date": "2032-01-25",
+        "season": "2031–32",
+        "team": "Napoli",
+        "opponent": "Como",
+        "venue": "Away",
+        "competition": "Serie A",
+        "status": "completed",
+        "opponentConfirmed": true,
+        "score": "2–1",
+        "resultText": "Como 1–2 Napoli",
+        "goalsFor": 2,
+        "goalsAgainst": 1,
+        "halftime": "Como 1–1 Napoli",
+        "events": [
+          {
+            "minute": "15",
+            "team": "Como",
+            "scorer": "Baird",
+            "assist": null,
+            "officialAssist": null,
+            "finish": "Rebound"
+          },
+          {
+            "minute": "43",
+            "team": "Napoli",
+            "scorer": "Pio Esposito",
+            "assist": "Edoardo Rossetti",
+            "officialAssist": true
+          },
+          {
+            "minute": "65",
+            "team": "Napoli",
+            "scorer": "Pio Esposito",
+            "assist": "Edoardo Rossetti",
+            "officialAssist": true,
+            "finish": "Header",
+            "precedingAction": "Rossetti cross"
+          }
+        ],
+        "cleanSheet": false
+      },
+      {
+        "date": "2032-01-28",
+        "season": "2031–32",
+        "team": "Napoli",
+        "opponent": "Athens",
+        "venue": "Away",
+        "competition": "Champions League",
+        "status": "completed",
+        "opponentConfirmed": true,
+        "score": "2–1",
+        "resultText": "Athens 1–2 Napoli",
+        "goalsFor": 2,
+        "goalsAgainst": 1,
+        "halftime": "Athens 0–2 Napoli",
+        "events": [
+          {
+            "minute": "12",
+            "team": "Napoli",
+            "scorer": "Mikey Moore",
+            "assist": "Maximilian Beier",
+            "officialAssist": true
+          },
+          {
+            "minute": "34",
+            "team": "Napoli",
+            "scorer": "Edoardo Rossetti",
+            "assist": "Scott McTominay",
+            "officialAssist": true
+          },
+          {
+            "minute": "59",
+            "team": "Athens",
+            "scorer": "Zine",
+            "assist": null,
+            "officialAssist": null
+          }
+        ],
+        "cleanSheet": false,
+        "stage": "League phase",
+        "matchday": 8,
+        "rotation": true,
+        "topEightSecured": true,
+        "directRoundOf16": true
+      },
+      {
+        "date": "2032-01-31",
+        "season": "2031–32",
+        "team": "Napoli",
+        "opponent": "Bergamo",
+        "venue": "Home",
+        "competition": "Serie A",
+        "status": "completed",
+        "opponentConfirmed": true,
+        "score": "2–1",
+        "resultText": "Napoli 2–1 Bergamo",
+        "goalsFor": 2,
+        "goalsAgainst": 1,
+        "halftime": "Napoli 2–0 Bergamo",
+        "events": [
+          {
+            "minute": "13",
+            "team": "Napoli",
+            "scorer": "Pio Esposito",
+            "assist": "Michael Kayode",
+            "officialAssist": true
+          },
+          {
+            "minute": "40",
+            "team": "Napoli",
+            "scorer": "Pio Esposito",
+            "assist": "Maximilian Beier",
+            "officialAssist": true
+          },
+          {
+            "minute": "60",
+            "team": "Bergamo",
+            "scorer": "López",
+            "assist": null,
+            "officialAssist": null
+          }
+        ],
+        "cleanSheet": false
+      }
+    ],
+    "form": {
+      "played": 10,
+      "wins": 9,
+      "draws": 1,
+      "losses": 0,
+      "shootoutDefeats": 1,
+      "goalsFor": 24,
+      "goalsAgainst": 7,
+      "cleanSheets": 4,
+      "pioGoals": 10,
+      "pioAssists": 3,
+      "beierGoals": 7,
+      "leaguePoints": 18
+    },
+    "response": {
+      "played": 8,
+      "wins": 8,
+      "goalsFor": 18,
+      "goalsAgainst": 4,
+      "cleanSheets": 4
+    },
+    "ratings": {
+      "Pio Esposito": 93,
+      "Maximilian Beier": 93,
+      "Warren Zaïre-Emery": 91,
+      "Ruud Nijstad": 79,
+      "Rafa Marín": 82,
+      "Anton Stach": 82
+    },
+    "league": {
+      "season": "2031–32",
+      "played": 23,
+      "won": 20,
+      "drawn": 1,
+      "lost": 2,
+      "goalsFor": 60,
+      "goalsAgainst": 17,
+      "goalDifference": 43,
+      "points": 61,
+      "position": 1,
+      "asOf": "2032-01-31",
+      "lastOpponent": "Bergamo",
+      "runnerUp": null,
+      "runnerUpPoints": null,
+      "leadPoints": null,
+      "rivalsAsOf": "2032-01-14",
+      "rivalResultsConfirmed": false
+    },
+    "europe": {
+      "stage": "League phase complete",
+      "played": 8,
+      "won": 7,
+      "drawn": 0,
+      "lost": 1,
+      "goalsFor": 17,
+      "goalsAgainst": 4,
+      "goalDifference": 13,
+      "points": 21,
+      "position": null,
+      "asOf": "2032-01-28",
+      "lastOpponent": "Athens",
+      "topEightSecured": true,
+      "directRoundOf16": true,
+      "cleanSheets": 5
+    }
   }
 }
