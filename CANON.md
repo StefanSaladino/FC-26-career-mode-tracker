@@ -1,3 +1,11 @@
+## 4 FEBRUARY 2032 — NAPOLI 5–1 PISA, PIO FOUR GOALS & JANUARY WINDOW CLOSE
+
+Coppa Italia home, FT 5–1, HT 0–0 inferred. 53′ Estêvão (Pio official assist); 60′ Pio (Moore brilliant through ball); 66′ Pio (Estêvão); 70′ Pio (Sebastiano Esposito); 74′ Meister (Pisa, assist unknown); 90′ Pio (McTominay). Progression; precise round and next cup opponent unknown. No official MOTM, debut, XI, substitutions, xG or ratings established. Nine consecutive wins since Supercoppa final, GF23 GA5, four clean sheets. Pio 4G1A, season45G7A career189G81A (270); Estêvão5G12A career8G19A; Moore7G8A career24G36A; Seba5G4A career5G4A; McTominay2G6A career14G32A. League unchanged 61pts P23; Europe unchanged 21pts direct R16. Next Latium home 8 February.
+
+January window: Josh Acheampong (England, 25, 84 OVR, 89 POT, CB/RB/CDM) signed permanently from Manchester United for $67.5m; four-year contract, Sporadic, $175k/week, $3.5m signing bonus. Exact date unknown; confirmed between Bergamo and Pisa. 41 contracted players, 18 loaned, 23 not marked loaned; prior census carried forward. Bournemouth offer for Buongiorno rejected; Chelsea talks for McTominay collapsed; both retained, Milan already collapsed. No additional signing or completed outgoing transfer in these approaches. Private negotiation figures and discussions excluded. 5 stories, 37 paragraphs, 40 comments and 10 replies. February character feature Pio. Prior compiled edition d67dcbf2e8c3: 950 articles, 219 results.
+
+---
+
 ## 17–31 JANUARY 2032 — FIVE WINS, EUROPEAN QUALIFICATION & JANUARY CLOSE
 
 2032-01-17 Napoli 2–1 Palermo, Serie A; HT Napoli 1–0 Palermo. 40′ Mikey Moore (assist unconfirmed) — Scramble in box; 75′ Pio Esposito (Scott McTominay); 85′ Dele-Bashiru (assist unconfirmed).

@@ -209,44 +209,82 @@
     }
   ],
   "latest_confirmed_match": {
-    "date": "2032-01-31",
+    "date": "2032-02-04",
     "season": "2031–32",
     "team": "Napoli",
-    "opponent": "Bergamo",
+    "opponent": "Pisa",
     "venue": "Home",
-    "competition": "Serie A",
+    "competition": "Coppa Italia",
     "status": "completed",
     "opponentConfirmed": true,
-    "score": "2–1",
-    "resultText": "Napoli 2–1 Bergamo",
-    "goalsFor": 2,
+    "score": "5–1",
+    "resultText": "Napoli 5–1 Pisa",
+    "goalsFor": 5,
     "goalsAgainst": 1,
-    "halftime": "Napoli 2–0 Bergamo",
+    "halftime": "Napoli 0–0 Pisa",
     "events": [
       {
-        "minute": "13",
+        "minute": "53",
         "team": "Napoli",
-        "scorer": "Pio Esposito",
-        "assist": "Michael Kayode",
-        "officialAssist": true
-      },
-      {
-        "minute": "40",
-        "team": "Napoli",
-        "scorer": "Pio Esposito",
-        "assist": "Maximilian Beier",
+        "scorer": "Estêvão",
+        "assist": "Pio Esposito",
         "officialAssist": true
       },
       {
         "minute": "60",
-        "team": "Bergamo",
-        "scorer": "López",
+        "team": "Napoli",
+        "scorer": "Pio Esposito",
+        "assist": "Mikey Moore",
+        "officialAssist": true,
+        "precedingAction": "Brilliant through ball from Moore"
+      },
+      {
+        "minute": "66",
+        "team": "Napoli",
+        "scorer": "Pio Esposito",
+        "assist": "Estêvão",
+        "officialAssist": true
+      },
+      {
+        "minute": "70",
+        "team": "Napoli",
+        "scorer": "Pio Esposito",
+        "assist": "Sebastiano Esposito",
+        "officialAssist": true
+      },
+      {
+        "minute": "74",
+        "team": "Pisa",
+        "scorer": "Meister",
         "assist": null,
         "officialAssist": null
+      },
+      {
+        "minute": "90",
+        "team": "Napoli",
+        "scorer": "Pio Esposito",
+        "assist": "Scott McTominay",
+        "officialAssist": true
       }
     ],
     "cleanSheet": false,
-    "result": "Napoli 2–1 Bergamo"
+    "progressed": true,
+    "stage": null,
+    "nextOpponent": null,
+    "extraTime": false,
+    "officialMOTM": null,
+    "pioMatch": {
+      "goals": 4,
+      "assists": 1,
+      "contributions": 5,
+      "seasonGoalsAfter": 45,
+      "seasonAssistsAfter": 7,
+      "careerGoalsAfter": 189,
+      "careerAssistsAfter": 81,
+      "careerContributionsAfter": 270
+    },
+    "notes": "HT inferred from first goal at 53′. No official award, precise cup round, debut, lineup, substitutions, xG or ratings confirmed.",
+    "result": "Napoli 5–1 Pisa"
   },
   "manager_press": {
     "status": "optional",
@@ -262,6 +300,30 @@
     "may_end": true
   },
   "latest_newsroom_package": {
+    "phase": "January window close and 4 February 2032 Pisa cup victory",
+    "status": "Authorised source package; compilation separate",
+    "stories": [
+      "napoli-pisa-five-one-pio-four-feb4-2032",
+      "pio-five-contributions-pisa-feb4-2032",
+      "napoli-acheampong-signing-january2032",
+      "napoli-buongiorno-mctominay-stay-window-2032",
+      "bellandi-pisa-nine-wins-feb4-2032"
+    ],
+    "sources": [
+      "stories-pisa-mercato-feb2032.js",
+      "site-visible-pisa-mercato-feb2032.js"
+    ],
+    "counts": {
+      "articles": 5,
+      "paragraphs": 37,
+      "topLevel": 40,
+      "threadedReplies": 10,
+      "totalComments": 50
+    },
+    "standards": "No invented manager quotes or debut; unknown precise cup round; failed negotiation fees excluded from public coverage.",
+    "imagery": "Previously approved archive illustrations"
+  },
+  "previous_newsroom_package": {
     "phase": "17–31 January 2032 · five matches and January close",
     "status": "Authorised source package; compiled publication separate",
     "stories": [
@@ -291,31 +353,6 @@
     },
     "standards": "No private negotiations or staff conversations, no invented manager quotes, unknown rival table retained as historical. February calendar transcribed from supplied schedule.",
     "imagery": "Previously approved archival illustrations"
-  },
-  "previous_newsroom_package": {
-    "phase": "14 January 2032 · Latium victory, verified top six, Estêvão, Milan talks",
-    "status": "Authorised source package; build/deployment separate",
-    "stories": [
-      "napoli-latium-two-nil-beier-pio-jan14-2032",
-      "estevao-crossing-latium-jan14-2032",
-      "napoli-eight-point-lead-matchday20-jan2032",
-      "milan-mctominay-no-agreement-jan14-2032"
-    ],
-    "sources": [
-      "stories-latium-table-january2032.js",
-      "site-visible-latium-table-january2032.js"
-    ],
-    "counts": {
-      "articles": 4,
-      "paragraphs": 31,
-      "topLevel": 35,
-      "threadedReplies": 3,
-      "totalComments": 38
-    },
-    "standards": "Unknown volley minute null, no rebound assist, verified top six only, no private fee/terms",
-    "imagery": "Previously approved archival illustrations",
-    "priorSourcePending": "3eaa43f6c1edec69599c8fe8c2788a85d3f1ba4b",
-    "repair": "Historical September academy prospect validation separated from current 12-player roster"
   },
   "release_history": [
     {
@@ -607,23 +644,90 @@
     "match_facts_unchanged": true
   },
   "compiled_publication": {
-    "revision": "e44811750de8",
-    "articles": 938,
-    "results": 214,
-    "status": "Previous compiled edition confirmed; new source pending build"
+    "revision": "d67dcbf2e8c3",
+    "articles": 950,
+    "results": 219,
+    "status": "Previous compiled edition confirmed; new source pending"
   },
   "latest_calendar_update": {
     "period": "February 2032",
     "confirmed": [
       {
         "date": "2032-02-04",
-        "team": "Napoli",
         "season": "2031–32",
+        "team": "Napoli",
         "opponent": "Pisa",
-        "competition": "Coppa Italia",
         "venue": "Home",
-        "status": "scheduled",
-        "opponentConfirmed": true
+        "competition": "Coppa Italia",
+        "status": "completed",
+        "opponentConfirmed": true,
+        "score": "5–1",
+        "resultText": "Napoli 5–1 Pisa",
+        "goalsFor": 5,
+        "goalsAgainst": 1,
+        "halftime": "Napoli 0–0 Pisa",
+        "events": [
+          {
+            "minute": "53",
+            "team": "Napoli",
+            "scorer": "Estêvão",
+            "assist": "Pio Esposito",
+            "officialAssist": true
+          },
+          {
+            "minute": "60",
+            "team": "Napoli",
+            "scorer": "Pio Esposito",
+            "assist": "Mikey Moore",
+            "officialAssist": true,
+            "precedingAction": "Brilliant through ball from Moore"
+          },
+          {
+            "minute": "66",
+            "team": "Napoli",
+            "scorer": "Pio Esposito",
+            "assist": "Estêvão",
+            "officialAssist": true
+          },
+          {
+            "minute": "70",
+            "team": "Napoli",
+            "scorer": "Pio Esposito",
+            "assist": "Sebastiano Esposito",
+            "officialAssist": true
+          },
+          {
+            "minute": "74",
+            "team": "Pisa",
+            "scorer": "Meister",
+            "assist": null,
+            "officialAssist": null
+          },
+          {
+            "minute": "90",
+            "team": "Napoli",
+            "scorer": "Pio Esposito",
+            "assist": "Scott McTominay",
+            "officialAssist": true
+          }
+        ],
+        "cleanSheet": false,
+        "progressed": true,
+        "stage": null,
+        "nextOpponent": null,
+        "extraTime": false,
+        "officialMOTM": null,
+        "pioMatch": {
+          "goals": 4,
+          "assists": 1,
+          "contributions": 5,
+          "seasonGoalsAfter": 45,
+          "seasonAssistsAfter": 7,
+          "careerGoalsAfter": 189,
+          "careerAssistsAfter": 81,
+          "careerContributionsAfter": 270
+        },
+        "notes": "HT inferred from first goal at 53′. No official award, precise cup round, debut, lineup, substitutions, xG or ratings confirmed."
       },
       {
         "date": "2032-02-08",
@@ -1207,10 +1311,11 @@
         "cleanSheet": false
       }
     ],
-    "nextClub": "Pisa home 4 February",
+    "nextClub": "Latium home 8 February",
     "nextSerieA": "Latium home 8 February",
     "nextEurope": null,
-    "nextInternational": null
+    "nextInternational": null,
+    "nextCup": null
   },
   "latest_canon_only_checkpoint": {
     "type": "Barcelona UCL R16 comeback now authorised for newsroom",
@@ -1246,7 +1351,31 @@
     "results": 141,
     "pagesRun": "https://github.com/StefanSaladino/FC-26-career-mode-tracker/actions/runs/42299659631"
   },
-  "latest_confirmed_transfer": "Real Madrid acquire Lutsharel Geertruida from Napoli for $46.5m after his $150k/week plus >$2m bonus extension demand causes talks to break down. Napoli SIGN 21-year-old Victor Hermansen from Fulham to replace him: 80 OVR, 87 potential cap; LB/RB/LM. Sporadic role, three-year deal, no release clause, $100k/week wage, $500k signing bonus. Hermansen incoming transfer fee and precise date unconfirmed; do not treat as centre-back or alter historic Geertruida stats (2G1A).",
+  "latest_confirmed_transfer": {
+    "name": "Josh Acheampong",
+    "nationality": "England",
+    "from": "Manchester United",
+    "to": "Napoli",
+    "type": "Permanent signing",
+    "fee": 67500000,
+    "position": "CB",
+    "positions": [
+      "CB",
+      "RB",
+      "CDM"
+    ],
+    "age": 25,
+    "overall": 84,
+    "potential": 89,
+    "preferredFoot": "Right",
+    "contractYears": 4,
+    "role": "Sporadic",
+    "weeklyWage": 175000,
+    "signingBonus": 3500000,
+    "status": "completed",
+    "period": "January 2032",
+    "date": null
+  },
   "latest_squad_business": {
     "player": "E. Rossetti",
     "status": "Returned from loan to Napoli current squad",
@@ -2866,6 +2995,66 @@
         "permanent_departures": 7
       },
       "scope": "Squad and academy state only. Existing Supercoppa newsroom edition, comments, goals and assists unchanged."
+    },
+    {
+      "season": "2031–32",
+      "period": "January 2032",
+      "completedArrival": {
+        "name": "Josh Acheampong",
+        "nationality": "England",
+        "from": "Manchester United",
+        "to": "Napoli",
+        "type": "Permanent signing",
+        "fee": 67500000,
+        "position": "CB",
+        "positions": [
+          "CB",
+          "RB",
+          "CDM"
+        ],
+        "age": 25,
+        "overall": 84,
+        "potential": 89,
+        "preferredFoot": "Right",
+        "contractYears": 4,
+        "role": "Sporadic",
+        "weeklyWage": 175000,
+        "signingBonus": 3500000,
+        "status": "completed",
+        "period": "January 2032",
+        "date": null
+      },
+      "completedDepartures": [],
+      "squad": {
+        "playerCount": 41,
+        "loanCount": 18,
+        "knownNotLoanedCount": 23
+      },
+      "windowStatus": {
+        "period": "January 2032",
+        "completedArrivals": [
+          {
+            "name": "Josh Acheampong",
+            "from": "Manchester United",
+            "fee": 67500000,
+            "contractYears": 4
+          }
+        ],
+        "completedDepartures": [],
+        "buongiorno": {
+          "club": "Bournemouth",
+          "status": "Offer rejected",
+          "completed": false
+        },
+        "mctominay": {
+          "club": "Chelsea",
+          "status": "Negotiations ended without agreement",
+          "completed": false,
+          "agreement": false,
+          "publicFee": null
+        },
+        "closed": true
+      }
     }
   ],
   "latest_supercoppa_2031_32": {
@@ -2899,7 +3088,7 @@
     "coverage": "Edoardo Rossetti 19-year-old decisive penalty; Elena De Luca player character feature, no invented interview; calendar month not provided."
   },
   "latest_squad_2031_32": {
-    "updated": "after Supercoppa final against Inter",
+    "updated": "January window close",
     "contracted_players": 37,
     "on_loan": 16,
     "not_marked_on_loan": 21,
@@ -2910,20 +3099,33 @@
     ],
     "loan_destinations_and_terms_unreported": true,
     "public_articles_added": 0,
-    "playerCount": 38,
-    "loanCount": 16,
-    "notMarkedLoanCount": 22,
+    "playerCount": 41,
+    "loanCount": 18,
+    "notMarkedLoanCount": 23,
     "newSigning": {
-      "name": "Ruud Nijstad",
+      "name": "Josh Acheampong",
+      "nationality": "England",
       "from": "Manchester United",
-      "fee": 27500000,
-      "weeklyWage": 84000,
-      "signingBonus": 700000,
-      "age": 23,
-      "overall": 78,
-      "potential": 88,
-      "contractYears": 3,
-      "role": "Prospect"
+      "to": "Napoli",
+      "type": "Permanent signing",
+      "fee": 67500000,
+      "position": "CB",
+      "positions": [
+        "CB",
+        "RB",
+        "CDM"
+      ],
+      "age": 25,
+      "overall": 84,
+      "potential": 89,
+      "preferredFoot": "Right",
+      "contractYears": 4,
+      "role": "Sporadic",
+      "weeklyWage": 175000,
+      "signingBonus": 3500000,
+      "status": "completed",
+      "period": "January 2032",
+      "date": null
     },
     "ratingsAsOf": "2032-01-20",
     "ratingUpdates": {
@@ -3178,24 +3380,24 @@
     "nextDate": null
   },
   "latest_club_contributions_2031_32": {
-    "asOf": "2032-01-31",
+    "asOf": "2032-02-04",
     "scope": "Competitive Napoli club only, no Italy or shootouts",
     "clubSeason": {
       "Pio Esposito": [
-        41,
-        6
+        45,
+        7
       ],
       "Sebastiano Esposito": [
         5,
-        3
+        4
       ],
       "Mikey Moore": [
         7,
-        7
+        8
       ],
       "Estêvão": [
-        4,
-        11
+        5,
+        12
       ],
       "Warren Zaïre-Emery": [
         2,
@@ -3219,7 +3421,7 @@
       ],
       "Scott McTominay": [
         2,
-        5
+        6
       ],
       "Alessandro Bastoni": [
         1,
@@ -3249,23 +3451,23 @@
     "totals": [
       [
         "Pio Esposito",
-        41,
-        6
+        45,
+        7
       ],
       [
         "Sebastiano Esposito",
         5,
-        3
+        4
       ],
       [
         "Mikey Moore",
         7,
-        7
+        8
       ],
       [
         "Estêvão",
-        4,
-        11
+        5,
+        12
       ],
       [
         "Warren Zaïre-Emery",
@@ -3295,7 +3497,7 @@
       [
         "Scott McTominay",
         2,
-        5
+        6
       ],
       [
         "Alessandro Bastoni",
@@ -3330,8 +3532,8 @@
     ],
     "careerConfirmed": {
       "Pio Esposito": [
-        185,
-        80
+        189,
+        81
       ],
       "Maximilian Beier": [
         146,
@@ -3343,7 +3545,7 @@
       ],
       "Mikey Moore": [
         24,
-        35
+        36
       ],
       "Giacomo Raspadori": [
         15,
@@ -3355,7 +3557,7 @@
       ],
       "Scott McTominay": [
         14,
-        31
+        32
       ],
       "Alphonso Davies": [
         13,
@@ -3386,8 +3588,8 @@
         11
       ],
       "Estêvão": [
-        7,
-        18
+        8,
+        19
       ],
       "Lirim Hasa": [
         2,
@@ -3475,7 +3677,7 @@
       ],
       "Sebastiano Esposito": [
         5,
-        3
+        4
       ],
       "Victor Hermansen": [
         0,
@@ -4503,6 +4705,30 @@
       },
       "standards": "No private negotiations or staff conversations, no invented manager quotes, unknown rival table retained as historical. February calendar transcribed from supplied schedule.",
       "imagery": "Previously approved archival illustrations"
+    },
+    {
+      "phase": "January window close and 4 February 2032 Pisa cup victory",
+      "status": "Authorised source package; compilation separate",
+      "stories": [
+        "napoli-pisa-five-one-pio-four-feb4-2032",
+        "pio-five-contributions-pisa-feb4-2032",
+        "napoli-acheampong-signing-january2032",
+        "napoli-buongiorno-mctominay-stay-window-2032",
+        "bellandi-pisa-nine-wins-feb4-2032"
+      ],
+      "sources": [
+        "stories-pisa-mercato-feb2032.js",
+        "site-visible-pisa-mercato-feb2032.js"
+      ],
+      "counts": {
+        "articles": 5,
+        "paragraphs": 37,
+        "topLevel": 40,
+        "threadedReplies": 10,
+        "totalComments": 50
+      },
+      "standards": "No invented manager quotes or debut; unknown precise cup round; failed negotiation fees excluded from public coverage.",
+      "imagery": "Previously approved archive illustrations"
     }
   ],
   "lecce_nov9_2031": {
@@ -6364,5 +6590,115 @@
       "directRoundOf16": true,
       "cleanSheets": 5
     }
+  },
+  "february_2032_player_features": {
+    "month": "2032-02",
+    "status": "covered",
+    "stories": [
+      "pio-five-contributions-pisa-feb4-2032"
+    ],
+    "note": "Character-led feature, no invented quotes."
+  },
+  "pisa_cup_feb4_2032": {
+    "date": "2032-02-04",
+    "season": "2031–32",
+    "team": "Napoli",
+    "opponent": "Pisa",
+    "venue": "Home",
+    "competition": "Coppa Italia",
+    "status": "completed",
+    "opponentConfirmed": true,
+    "score": "5–1",
+    "resultText": "Napoli 5–1 Pisa",
+    "goalsFor": 5,
+    "goalsAgainst": 1,
+    "halftime": "Napoli 0–0 Pisa",
+    "events": [
+      {
+        "minute": "53",
+        "team": "Napoli",
+        "scorer": "Estêvão",
+        "assist": "Pio Esposito",
+        "officialAssist": true
+      },
+      {
+        "minute": "60",
+        "team": "Napoli",
+        "scorer": "Pio Esposito",
+        "assist": "Mikey Moore",
+        "officialAssist": true,
+        "precedingAction": "Brilliant through ball from Moore"
+      },
+      {
+        "minute": "66",
+        "team": "Napoli",
+        "scorer": "Pio Esposito",
+        "assist": "Estêvão",
+        "officialAssist": true
+      },
+      {
+        "minute": "70",
+        "team": "Napoli",
+        "scorer": "Pio Esposito",
+        "assist": "Sebastiano Esposito",
+        "officialAssist": true
+      },
+      {
+        "minute": "74",
+        "team": "Pisa",
+        "scorer": "Meister",
+        "assist": null,
+        "officialAssist": null
+      },
+      {
+        "minute": "90",
+        "team": "Napoli",
+        "scorer": "Pio Esposito",
+        "assist": "Scott McTominay",
+        "officialAssist": true
+      }
+    ],
+    "cleanSheet": false,
+    "progressed": true,
+    "stage": null,
+    "nextOpponent": null,
+    "extraTime": false,
+    "officialMOTM": null,
+    "pioMatch": {
+      "goals": 4,
+      "assists": 1,
+      "contributions": 5,
+      "seasonGoalsAfter": 45,
+      "seasonAssistsAfter": 7,
+      "careerGoalsAfter": 189,
+      "careerAssistsAfter": 81,
+      "careerContributionsAfter": 270
+    },
+    "notes": "HT inferred from first goal at 53′. No official award, precise cup round, debut, lineup, substitutions, xG or ratings confirmed."
+  },
+  "january_window_close_2032": {
+    "period": "January 2032",
+    "completedArrivals": [
+      {
+        "name": "Josh Acheampong",
+        "from": "Manchester United",
+        "fee": 67500000,
+        "contractYears": 4
+      }
+    ],
+    "completedDepartures": [],
+    "buongiorno": {
+      "club": "Bournemouth",
+      "status": "Offer rejected",
+      "completed": false
+    },
+    "mctominay": {
+      "club": "Chelsea",
+      "status": "Negotiations ended without agreement",
+      "completed": false,
+      "agreement": false,
+      "publicFee": null
+    },
+    "closed": true
   }
 }
