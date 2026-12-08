@@ -1,12 +1,108 @@
 {
-  "revision": "d67dcbf2e8c3",
-  "articles": 950,
-  "results": 219,
+  "revision": "f350e6bbd0e0",
+  "articles": 955,
+  "results": 220,
   "seasons": 5,
   "statsAudit": {
+    "pisaScore": "Napoli 5–1 Pisa",
+    "pisaEvents": [
+      {
+        "minute": "53",
+        "team": "Napoli",
+        "scorer": "Estêvão",
+        "assist": "Pio Esposito",
+        "officialAssist": true
+      },
+      {
+        "minute": "60",
+        "team": "Napoli",
+        "scorer": "Pio Esposito",
+        "assist": "Mikey Moore",
+        "officialAssist": true,
+        "precedingAction": "Brilliant through ball from Moore"
+      },
+      {
+        "minute": "66",
+        "team": "Napoli",
+        "scorer": "Pio Esposito",
+        "assist": "Estêvão",
+        "officialAssist": true
+      },
+      {
+        "minute": "70",
+        "team": "Napoli",
+        "scorer": "Pio Esposito",
+        "assist": "Sebastiano Esposito",
+        "officialAssist": true
+      },
+      {
+        "minute": "74",
+        "team": "Pisa",
+        "scorer": "Meister",
+        "assist": null,
+        "officialAssist": null
+      },
+      {
+        "minute": "90",
+        "team": "Napoli",
+        "scorer": "Pio Esposito",
+        "assist": "Scott McTominay",
+        "officialAssist": true
+      }
+    ],
+    "acheampong": {
+      "name": "Josh Acheampong",
+      "nationality": "England",
+      "from": "Manchester United",
+      "to": "Napoli",
+      "type": "Permanent signing",
+      "fee": 67500000,
+      "position": "CB",
+      "positions": [
+        "CB",
+        "RB",
+        "CDM"
+      ],
+      "age": 25,
+      "overall": 84,
+      "potential": 89,
+      "preferredFoot": "Right",
+      "contractYears": 4,
+      "role": "Sporadic",
+      "weeklyWage": 175000,
+      "signingBonus": 3500000,
+      "status": "completed",
+      "period": "January 2032",
+      "date": null
+    },
+    "windowClose": {
+      "period": "January 2032",
+      "completedArrivals": [
+        {
+          "name": "Josh Acheampong",
+          "from": "Manchester United",
+          "fee": 67500000,
+          "contractYears": 4
+        }
+      ],
+      "completedDepartures": [],
+      "buongiorno": {
+        "club": "Bournemouth",
+        "status": "Offer rejected",
+        "completed": false
+      },
+      "mctominay": {
+        "club": "Chelsea",
+        "status": "Negotiations ended without agreement",
+        "completed": false,
+        "agreement": false,
+        "publicFee": null
+      },
+      "closed": true
+    },
     "seasonPio": [
-      41,
-      6
+      45,
+      7
     ],
     "bolognaScore": "Bologna 2–1 Napoli",
     "romaSemifinalScore": "Napoli 5–2 Roma",
@@ -1383,8 +1479,8 @@
     "keanPortugalAssists": 2,
     "italyFourFriendlyGoals": 12,
     "careerPio": [
-      185,
-      80
+      189,
+      81
     ],
     "historicalPio": [
       34,
@@ -1403,7 +1499,7 @@
       "goalDifference": 10,
       "points": 20
     },
-    "nextClub": "Pisa",
+    "nextClub": "Latium",
     "latestEurope": "Athens 1–2 Napoli",
     "latestSerieA": "Napoli 2–1 Bergamo",
     "latestInternational": "Italy 2–1 Portugal",
@@ -1475,7 +1571,7 @@
     "calafioriSeasonAssist": 1
   },
   "publicationVoice": {
-    "articleCount": 950
+    "articleCount": 955
   },
   "legacyErrors": []
 }
